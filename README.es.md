@@ -1,0 +1,37 @@
+# Elias Rafael de Souza | Portafolio profesional
+
+[English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md)
+
+**Ingeniero de Software Senior | Desarrollador Full Stack | Consultor de IA y Automatización**
+
+Residente en España · Disponible para oportunidades presenciales, híbridas y remotas
+
+[LinkedIn](https://www.linkedin.com/in/erafa/?locale=es_ES) · [GitHub](https://github.com/eliasrafael)
+
+## Sobre mí
+
+Profesional con más de 19 años de experiencia en tecnología, desarrollo web, integración de sistemas y soluciones digitales. Titulación universitaria en Ciencias de la Computación, especialización de posgrado en Comunicación y Medios Digitales y más de ocho años de experiencia docente universitaria.
+
+Mi trabajo conecta ingeniería de software, IA aplicada, automatización de procesos, análisis de datos y MarTech. Defiendo el desarrollo asistido por IA con especificaciones claras, revisión humana y resultados verificables.
+
+## Áreas del portafolio
+
+| Área | Estado |
+|---|---|
+| [Ingeniería de software](01-software-engineering/README.md) | Pendiente de revisión |
+| [Inteligencia artificial](02-artificial-intelligence/README.md) | Pendiente de revisión |
+| [Automatización e integraciones](03-automation-and-integrations/README.md) | Pendiente de revisión |
+| [Datos y Business Intelligence](04-data-and-business-intelligence/README.md) | Pendiente de revisión |
+| [Desarrollo web](05-web-development/README.md) | Pendiente de revisión |
+| [Marketing digital y MarTech](06-digital-marketing/README.md) | Pendiente de revisión |
+| [Experiencia académica](07-academic-experience/README.md) | Pendiente de revisión |
+
+## Tecnologías
+
+PHP · JavaScript · React.js · HTML · CSS · MySQL · PostgreSQL · Supabase · APIs REST · n8n · WordPress · Git · Looker Studio · Google Analytics
+
+## Alcance
+
+Portafolio en preparación. Los casos aprobados documentarán mi contribución, arquitectura, decisiones técnicas, validaciones y estado real. Las capturas históricas se identificarán como tales y las demostraciones utilizarán datos sintéticos cuando corresponda. No se publicarán credenciales ni datos privados de clientes.
+
+Contacto profesional a través de LinkedIn.

@@ -1,2 +1,41 @@
-# professional-portfolio
-Professional portfolio showcasing software engineering, artificial intelligence, process automation, systems integration, business intelligence, web development, and MarTech projects.
+# Elias Rafael de Souza | Professional Portfolio
+
+[English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md)
+
+**Senior Software Engineer | Full-Stack Developer | AI & Automation Consultant**
+
+Based in Spain · Open to on-site, hybrid and remote opportunities
+
+[LinkedIn](https://www.linkedin.com/in/erafa/) · [GitHub](https://github.com/eliasrafael)
+
+## About
+
+Software professional with over 19 years of experience in technology, web development, systems integration and digital solutions. Bachelor's degree in Computer Science, postgraduate specialization in Communication and Digital Media, and more than eight years of university teaching experience.
+
+My work connects software engineering, applied AI, process automation, data analytics and MarTech. I value responsible AI-assisted development, clear specifications, human review and verifiable results.
+
+## Areas of work
+
+| Area | Focus | Portfolio status |
+|---|---|---|
+| [Software engineering](01-software-engineering/README.md) | Software architecture, application development, modernization, testing and delivery. | Pending review |
+| [Artificial intelligence](02-artificial-intelligence/README.md) | Applied AI, agent design, evaluation and responsible AI engineering. | Pending review |
+| [Automation and integrations](03-automation-and-integrations/README.md) | API integration, workflow orchestration, process automation and operational reliability. | Pending review |
+| [Data and business intelligence](04-data-and-business-intelligence/README.md) | Data ingestion, transformation, validation, reporting and dashboards. | Pending review |
+| [Web development](05-web-development/README.md) | Web applications, WordPress, front-end development and historical website layouts. | Pending review |
+| [Digital marketing and MarTech](06-digital-marketing/README.md) | Analytics instrumentation, CRM integration, marketing automation and campaign measurement. | Pending review |
+| [Academic experience](07-academic-experience/README.md) | University teaching, technical knowledge sharing and academic evaluation. | Pending review |
+
+## Technologies
+
+PHP · JavaScript · React.js · HTML · CSS · MySQL · PostgreSQL · Supabase · REST APIs · n8n · WordPress · Git · Looker Studio · Google Analytics
+
+## How to read this portfolio
+
+This repository is being assembled. The sections above describe areas of professional experience and candidate material; they do not represent completed public demonstrations. Approved case studies will explain my individual contributions, architecture, trade-offs, validation and actual project status.
+
+Historical layouts and screenshots will be clearly marked as archived work. Demonstrations will use synthetic data where necessary. Client repositories, private operational records and credentials are excluded.
+
+## Contact
+
+Please contact me through LinkedIn for professional opportunities.

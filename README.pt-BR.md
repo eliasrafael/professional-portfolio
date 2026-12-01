@@ -1,0 +1,37 @@
+# Elias Rafael de Souza | Portfólio profissional
+
+[English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md)
+
+**Engenheiro de Software Sênior | Desenvolvedor Full Stack | Consultor de IA e Automação**
+
+Residente na Espanha · Disponível para oportunidades presenciais, híbridas e remotas
+
+[LinkedIn](https://www.linkedin.com/in/erafa/) · [GitHub](https://github.com/eliasrafael)
+
+## Sobre
+
+Profissional com mais de 19 anos de experiência em tecnologia, desenvolvimento web, integração de sistemas e soluções digitais. Bacharel em Ciência da Computação, especialista em Comunicação e Mídias Digitais e com mais de oito anos de docência universitária.
+
+Minha atuação conecta engenharia de software, IA aplicada, automação de processos, análise de dados e MarTech. Valorizo o desenvolvimento assistido por IA com especificações claras, revisão humana e resultados verificáveis.
+
+## Áreas do portfólio
+
+| Área | Situação |
+|---|---|
+| [Engenharia de software](01-software-engineering/README.md) | Pendente de revisão |
+| [Inteligência artificial](02-artificial-intelligence/README.md) | Pendente de revisão |
+| [Automação e integrações](03-automation-and-integrations/README.md) | Pendente de revisão |
+| [Dados e Business Intelligence](04-data-and-business-intelligence/README.md) | Pendente de revisão |
+| [Desenvolvimento web](05-web-development/README.md) | Pendente de revisão |
+| [Marketing digital e MarTech](06-digital-marketing/README.md) | Pendente de revisão |
+| [Experiência acadêmica](07-academic-experience/README.md) | Pendente de revisão |
+
+## Tecnologias
+
+PHP · JavaScript · React.js · HTML · CSS · MySQL · PostgreSQL · Supabase · APIs REST · n8n · WordPress · Git · Looker Studio · Google Analytics
+
+## Escopo
+
+Portfólio em preparação. Os cases aprovados documentarão minha contribuição, arquitetura, decisões técnicas, validações e situação real. Capturas históricas serão identificadas como tal e demonstrações utilizarão dados sintéticos quando necessário. Credenciais e dados privados de clientes não serão publicados.
+
+Contato profissional pelo LinkedIn.

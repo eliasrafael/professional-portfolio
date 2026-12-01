@@ -1,0 +1,27 @@
+# Publication checklist
+
+The portfolio is private during preparation. Visibility changes require explicit owner approval.
+
+## Per case
+- [ ] Scope, dates, status and individual role verified.
+- [ ] Metrics and validation claims supported by evidence.
+- [ ] Client names, logos, code and screenshots authorized or replaced with anonymous alternatives.
+- [ ] Demo data synthetic or explicitly approved for publication.
+- [ ] Images checked for personal data, identifiers, private URLs, QR codes, hidden layers and metadata.
+- [ ] No credentials, tokens, cookies, internal addresses, raw exports, backups or operational logs.
+- [ ] Third-party code and assets reviewed for licensing and attribution.
+- [ ] Runnable examples documented and tested, when applicable.
+- [ ] Links and language navigation verified.
+- [ ] Owner approves the case.
+
+## Repository-wide
+- [ ] Review all branches, tags, commits and publicly reachable PR material.
+- [ ] Run appropriate secret scanning and inspect results; a .gitignore alone does not ensure security.
+- [ ] Check file metadata, history and large files.
+- [ ] Review license selection and rights for each artifact; no blanket open-source license until scope is agreed.
+- [ ] Remove or clearly label incomplete sections.
+- [ ] Review public-facing content and translations.
+- [ ] Obtain explicit owner approval to publish.
+- [ ] Verify public access after authorized visibility change, then update LinkedIn and CV links.
+
+If confidential material is ever committed, stop publication and assess containment, credential rotation where necessary, and history remediation in a separate approved workflow.

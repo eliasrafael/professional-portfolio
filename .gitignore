@@ -1,0 +1,23 @@
+# Local and confidential files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+private/
+raw-data/
+backups/
+*.sql
+*.sqlite
+*.sqlite3
+*.log
+*.zip
+*.wpress
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/

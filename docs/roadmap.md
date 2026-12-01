@@ -1,0 +1,29 @@
+# Portfolio roadmap
+
+Goal: a recruiter-facing central repository that shows demonstrable work without exposing source projects or client information.
+
+| Phase | Deliverable | Status |
+|---|---|---|
+| 01 | Foundation, language navigation, rules and templates | In review |
+| 02 | WordPress dashboard modernization case | Pending source audit |
+| 03 | Marketing BI case and synthetic-data demonstration | Pending |
+| 04 | Authorized or anonymized web and measurement case | Pending |
+| 05 | Responsible AI Radar case | Pending |
+| 06 | AI agent architecture and workflow case | Pending |
+| 07 | WordPress modernization and staging case | Pending |
+| 08 | Historical website gallery | Pending |
+| 09 | Privacy, rights, history and publication review | Pending |
+| 10 | LinkedIn, GitHub profile and CV integration | Pending |
+
+## Definition of done for a case
+
+- A clear problem, personal role, solution and status.
+- Verified technical claims and proportionate architecture documentation.
+- Evidence approved for public use; synthetic data labeled.
+- Reproducible instructions for runnable demonstrations.
+- Tests and results reported only when actually verified.
+- Limitations and lessons learned stated.
+- Rights, privacy, security and links reviewed.
+- Owner approval recorded before publication.
+
+Do not publish placeholders as completed work. Before release, replace empty sections with reviewed material or hide them from the public landing page.

@@ -18,7 +18,7 @@ My work connects software engineering, applied AI, process automation, data anal
 
 [**Rafinha Digital Dashboard — WordPress plugin modernization**](01-software-engineering/wordpress-dashboard/README.md) · PHP, WordPress, modular reconstruction and CI packaging · Owner-approved private case; publication pending.
 
-[**Marketing BI — paid and organic analytics**](04-data-and-business-intelligence/marketing-bi/README.md) · Anonymized case and offline synthetic-data demo · In review.
+[**Marketing BI — paid and organic analytics**](04-data-and-business-intelligence/marketing-bi/README.md) · Historical case and offline synthetic-data demo · Owner-approved private case; publication gate pending.
 
 ## Areas of work
 

@@ -18,7 +18,7 @@ Minha atuação conecta engenharia de software, IA aplicada, automação de proc
 
 [**Rafinha Digital Dashboard — Modernização de plugin WordPress**](01-software-engineering/wordpress-dashboard/README.pt-BR.md) · Case privado aprovado; publicação pendente.
 
-[**Marketing BI — análise de mídia paga e orgânica**](04-data-and-business-intelligence/marketing-bi/README.pt-BR.md) · Case anonimizado e demo sintética · Em revisão.
+[**Marketing BI — análise de mídia paga e orgânica**](04-data-and-business-intelligence/marketing-bi/README.pt-BR.md) · Case histórico e demo sintética · Aprovado em privado; publicação pendente.
 
 ## Áreas do portfólio
 

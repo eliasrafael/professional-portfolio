@@ -25,3 +25,7 @@ The portfolio is private during preparation. Visibility changes require explicit
 - [ ] Verify public access after authorized visibility change, then update LinkedIn and CV links.
 
 If confidential material is ever committed, stop publication and assess containment, credential rotation where necessary, and history remediation in a separate approved workflow.
+
+## Case-specific publication blocker — Marketing BI
+
+- [ ] Obtain documented permission for public disclosure of historical commercial metrics retained in the owner-approved private screenshots, and review residual identification risks. Otherwise replace with synthetic figures and remediate all reachable Git history before any public visibility change. Private integration approval is not third-party disclosure permission.

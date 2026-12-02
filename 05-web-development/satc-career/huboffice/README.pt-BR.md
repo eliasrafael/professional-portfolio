@@ -15,5 +15,3 @@ Realizei a programação e implementação deste site durante meu vínculo com a
 Captura fornecida em dezembro de 2026, após o encerramento do meu vínculo profissional. Documenta a apresentação visual da captura fornecida, não a autoria exclusiva do conteúdo ou layout atual.
 
 ![HubOffice](screenshots/homepage.webp)
-
-Somente revisão privada. Marcas, fotografias, pessoas (inclusive possíveis menores), materiais de eventos e conteúdo editorial de terceiros exigem revisão de direitos e privacidade antes da publicação. Não são afirmados testes operacionais atuais, inspeção de código ou versões tecnológicas.

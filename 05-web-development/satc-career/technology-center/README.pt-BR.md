@@ -15,5 +15,3 @@ Realizei a programação e implementação deste site durante meu vínculo com a
 Captura de acervo identificada como 2021 no nome do arquivo. Representa uma interface histórica, não uma implantação atual.
 
 ![Satc — Centro Tecnológico](screenshots/homepage.webp)
-
-Somente revisão privada. Marcas, fotografias, pessoas (inclusive possíveis menores), materiais de eventos e conteúdo editorial de terceiros exigem revisão de direitos e privacidade antes da publicação. Não são afirmados testes operacionais atuais, inspeção de código ou versões tecnológicas.

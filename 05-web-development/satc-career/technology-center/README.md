@@ -15,5 +15,3 @@ I programmed and implemented this website during my employment at Satc. I no lon
 Archival capture identified as 2021 in its filename. It shows a historical interface, not a current deployment.
 
 ![Satc — Centro Tecnológico](screenshots/homepage.webp)
-
-Private review only. Third-party branding, photographs, people (including potential minors), event material, and editorial content require rights and privacy review before public release. No current operational tests, source inspection or technology-version claims are made.

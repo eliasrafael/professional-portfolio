@@ -29,5 +29,3 @@ La generación de 2016 muestra un diseño de noticias en lista con navegación e
 Esta generación se remonta aproximadamente a 2020 y sigue en uso según mi información. La captura se proporcionó en diciembre de 2026, después de finalizar mi empleo en 2025. Mi contribución corresponde a la programación e implementación durante mi empleo, no al mantenimiento ni a cambios posteriores. La fecha aproximada de introducción y la continuidad de uso se basan en mi experiencia profesional, no en comprobaciones independientes de lanzamiento o disponibilidad.
 
 ![Satc — Portal de notícias](screenshots/homepage.webp)
-
-Solo revisión privada. Las marcas, fotografías, personas (incluidos posibles menores), material de eventos y contenido editorial de terceros requieren revisión de derechos y privacidad antes de publicar. No se afirman pruebas actuales, inspección de código ni versiones tecnológicas.

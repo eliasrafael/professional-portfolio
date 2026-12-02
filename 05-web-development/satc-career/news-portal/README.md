@@ -29,5 +29,3 @@ The 2016 generation shows a list-based news layout with editorial navigation, in
 This generation dates to approximately 2020 and remains in use according to my account. The screenshot was supplied in December 2026, after my employment ended in 2025. My contribution concerns programming and implementation during my employment, not subsequent maintenance or changes. The approximate introduction date and continued use are based on my professional account, not independent launch or availability checks.
 
 ![Satc — Portal de notícias](screenshots/homepage.webp)
-
-Private review only. Third-party branding, photographs, people (including potential minors), event material, and editorial content require rights and privacy review before public release. No current operational tests, source inspection or technology-version claims are made.

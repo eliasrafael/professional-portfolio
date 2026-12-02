@@ -33,3 +33,9 @@ If confidential material is ever committed, stop publication and assess containm
 ## Case-specific publication blocker — Summit
 
 - [ ] Obtain client authorization for name, website URL, brand, images and public case details, or anonymize and remove restricted material from reachable history before publication. No original source, passenger records, account IDs or provider endpoints in the case. Public website availability does not imply publication permission.
+
+## Additional release controls — web and historical evidence
+
+- [ ] Obtain documented public-use permission for the WordPress dashboard visuals and third-party visual assets, client website cases (Descomplicando Visto, CCar Multimarcas, Educador de Cães, Leste55 and Kratos Training), O que fazer em Criciúma photographs and map, and Satc/UniSatc historical and contemporary screenshots, including editorial photographs, institutional brands, possible minors and event material. The owner's programming contribution is documented separately from visual authorship.
+- [ ] If rights are unavailable or uncertain, use independently created illustrations/synthetic examples or remove the affected visuals in a clean public export. A text cleanup or removal on the current branch does not remove previously committed material from reachable history.
+- [ ] Review all historical PRs and commits before changing this repository's visibility. Preserve the private review archive until a separately approved release strategy resolves any restrictions.

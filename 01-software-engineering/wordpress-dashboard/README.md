@@ -76,7 +76,21 @@ No quantitative performance, productivity or business-impact metrics are asserte
 
 ## Visual evidence
 
-Original screenshots are not included yet. A future visual supplement can show the dashboard, login screen and capability-dependent navigation in an approved test environment with fictional account data. See [visual evidence plan](screenshots/README.md).
+Two authentic screenshots supplied by the project owner on 2 December 2026 illustrate the implemented interface. The administrative toolbar was cropped, and the account name and site-specific return-link text were masked. No interface features were reconstructed. The exact version and environment of these captures were not independently verified.
+
+### Administrative dashboard
+
+![Branded WordPress administrative dashboard with sidebar navigation, welcome area, support links and quick actions](screenshots/dashboard-home-admin.png)
+
+*Personalized administrative landing page and navigation.*
+
+### Login screen
+
+![Branded WordPress login screen retaining the native authentication form](screenshots/login-screen.png)
+
+*Customized login identity with empty credential fields.*
+
+These images demonstrate the visual interface, not a comparison of permission levels or a new runtime test. See [visual evidence notes](screenshots/README.md).
 
 ## Status and limitations
 

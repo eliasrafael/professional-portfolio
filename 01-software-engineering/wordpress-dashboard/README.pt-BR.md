@@ -14,6 +14,18 @@ Minha participação abrange requisitos, decisões técnicas, revisão e valida�
 
 As evidências revisadas incluem validação sintática em PHP 8.2 e 8.5, empacotamento por lista de 14 arquivos autorizados e geração de artefatos ZIP e SHA-256. As notas de release registram homologação visual histórica em produção; não foi realizada nova verificação do ambiente.
 
-O código original e os pacotes permanecem privados. Não se afirma auditoria completa de segurança, compatibilidade integral ou resultados quantitativos não medidos. Evidências visuais aguardam revisão e autorização.
+O código original e os pacotes permanecem privados. Não se afirma auditoria completa de segurança, compatibilidade integral ou resultados quantitativos não medidos. Incluímos duas capturas reais fornecidas pelo proprietário em 2 de dezembro de 2026, com dados identificadores ocultados. A versão exata e o ambiente das capturas não foram verificados independentemente.
 
 [Arquitetura](architecture.md) · [Validação](validation.md)
+
+## Evidências visuais
+
+![Painel administrativo personalizado](screenshots/dashboard-home-admin.png)
+
+*Painel administrativo, navegação e atalhos de acesso.*
+
+![Tela de login personalizada](screenshots/login-screen.png)
+
+*Identidade visual e formulário nativo do WordPress.*
+
+As imagens ilustram a interface, sem comprovar diferenças entre perfis de permissão.

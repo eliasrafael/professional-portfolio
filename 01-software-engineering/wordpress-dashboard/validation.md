@@ -35,7 +35,8 @@ The original checklist is historical and does not provide a pass/fail report for
 - [x] Source evidence inspected for the claims in this draft.
 - [x] No copied plugin source, private source links, operational identifiers or production package in the case.
 - [ ] Owner verifies contribution wording and approves the case.
-- [ ] Optional visual evidence supplied and reviewed for rights/privacy.
+- [x] Two owner-supplied screenshots received, visually reviewed and redacted for inclusion in the private draft.
+- [ ] Final public-use review of screenshots, including rights and visible third-party plugin names.
 - [ ] Full portfolio-wide history, rights and secret review before public visibility.
 
 No application runtime testing was performed as part of this portfolio documentation change.

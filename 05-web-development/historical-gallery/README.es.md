@@ -4,4 +4,4 @@
 
 [Kratos Training](../kratos-training/README.es.md) — diseño original y programación; sitio histórico conservado tras finalizar su publicación original.
 
-Se añadirán otros diseños archivados cuando se reciban. La captura completa de Kratos ha sido revisada; quedan pendientes la incorporación de la imagen y la revisión de derechos.
+Se añadirán otros diseños archivados cuando se reciban. La captura completa de Kratos está incluida en su caso; la revisión de derechos sigue pendiente.

@@ -18,13 +18,13 @@ The client supplied the layout as an image. I converted it into HTML and program
 
 The supplied public URL could not be retrieved by the web reader on 2 December 2026. This is not proof that the website is offline. No current runtime or visual test is claimed.
 
-Authorship and project scope are confirmed by the developer. Original source code, technology versions, project dates and client publication rights have not been independently reviewed. No source code, credentials or customer records are reproduced.
+Authorship and project scope are confirmed by the developer. Original source code, technology versions and exact project dates are outside the documented scope. No source code, credentials or customer records are reproduced.
 
 ## Visual evidence — original website
 
 ![Leste55 — Full-page capture](screenshots/homepage.webp)
 
-*Full-page screenshot supplied on 2 December 2026, converted to WebP for display. Private review; rights and privacy clearance required before public release.*
+*Full-page screenshot supplied on 2 December 2026, converted to WebP for display.*
 
 The full-page capture shows a hero, agency overview, alternating service sections, a blog area and a contact form. The original visual design was supplied; my contribution is its web implementation. The visible example blog post and form are not evidence of completed editorial content or functional submission.
 

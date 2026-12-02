@@ -15,5 +15,3 @@ Programé e implementé este sitio durante mi empleo en Satc. Ya no lo mantengo;
 Captura proporcionada en diciembre de 2026, después de terminar mi empleo. Documenta la presentación visual en la captura proporcionada, no la autoría exclusiva del contenido o diseño actual.
 
 ![HubOffice](screenshots/homepage.webp)
-
-Solo revisión privada. Las marcas, fotografías, personas (incluidos posibles menores), material de eventos y contenido editorial de terceros requieren revisión de derechos y privacidad antes de publicar. No se afirman pruebas actuales, inspección de código ni versiones tecnológicas.

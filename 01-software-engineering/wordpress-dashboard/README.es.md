@@ -1,31 +1,88 @@
 # Rafinha Digital Dashboard — Modernización de un plugin WordPress
 
-[English — caso completo](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md)
+[English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Portafolio](../../README.es.md)
 
-**Versión documentada:** 1.0.5, 12 de noviembre de 2026.
+**Tipo:** reconstrucción independiente de un plugin y modernización de software  
+**Versión documentada:** 1.0.5 — 12 de noviembre de 2026  
+**Evidencias:** implementación, metadatos de versión, CI y homologación visual histórica registrada en las notas de versión.
 
-Reconstrucción independiente de un plugin administrativo de WordPress a partir de requisitos funcionales, sin reutilizar la implementación antigua de procedencia incierta.
+## Visión general y problema de negocio
 
-La solución separa el núcleo funcional, la identidad visual y las integraciones opcionales con Elementor y Yoast. Incluye una página administrativa personalizada, identidad de acceso, enlaces de soporte y navegación adaptada a las capacidades nativas de WordPress.
+Rafinha Digital Dashboard personaliza la administración de WordPress con identidad visual, panel inicial, pantalla de acceso, enlaces de soporte e integraciones opcionales con Elementor y Yoast SEO. La reconstrucción independiente partió del comportamiento acordado, sin reutilizar la implementación antigua de origen y licencia inciertos.
 
-Mi participación abarca requisitos, decisiones técnicas, revisión y validación del desarrollo asistido por IA; la atribución individual definitiva queda pendiente de revisión.
+El reto era preservar la experiencia y los flujos editoriales, respetando el modelo nativo de permisos y evitando accesos administrativos innecesarios para usuarios sin las capacidades correspondientes.
 
-**Tecnologías:** PHP, WordPress, HTML, CSS, Elementor, Yoast, Git y GitHub Actions.
+## Mi contribución
 
-Las evidencias revisadas incluyen validaciones sintácticas en PHP 8.2 y 8.5, empaquetado mediante una lista de 14 archivos autorizados y generación de artefactos ZIP y SHA-256. Las notas de versión registran la homologación visual histórica en producción; no se ha realizado una nueva comprobación del entorno.
+Participé en los requisitos, decisiones de implementación, revisión técnica y validación de la reconstrucción asistida por IA, combinando especificaciones, entregas incrementales, revisión humana y preparación de versiones.
 
-El código original y los paquetes permanecen privados. No se afirma una auditoría de seguridad completa, compatibilidad integral ni resultados cuantitativos no medidos. Se incluyen dos capturas reales facilitadas por el propietario el 2 de diciembre de 2026, con datos de identificación ocultos. La versión exacta y el entorno de las capturas no se verificaron de forma independiente.
+## Solución
 
-[Arquitectura](architecture.md) · [Validación](validation.md)
+- Configuración centralizada de marca y recursos visuales locales.
+- Panel administrativo con saludo personalizado, navegación y enlaces de soporte.
+- Identidad de acceso mediante hooks de WordPress, conservando el formulario nativo de autenticación.
+- Accesos rápidos adaptados a las capacidades nativas.
+- Integraciones opcionales de Elementor y Yoast, cargadas tras inicializarse sus dependencias.
+- Estilos administrativos y de acceso separados de los módulos funcionales.
+- Redirección controlada de accesos normales al panel, preservando las solicitudes internas.
+
+## Arquitectura y tecnologías
+
+PHP · WordPress Plugin API · Actions y Filters · HTML · CSS · Elementor · Yoast SEO · Git · GitHub Actions.
+
+[Arquitectura y decisiones de diseño](architecture.md)
+
+## Decisiones de ingeniería
+
+| Decisión | Objetivo |
+|---|---|
+| Reconstrucción independiente | Implementar el comportamiento acordado sin reutilizar código antiguo de procedencia incierta. |
+| Separación de núcleo, marca e integraciones | Aislar responsabilidades y dependencias opcionales. |
+| Capacidades nativas de WordPress | Preservar permisos sin crear roles ni conceder capacidades. |
+| Carga condicional | Evitar activar integraciones antes de inicializar sus dependencias. |
+| Alcance de solicitudes y estilos | Preservar flujos editoriales y solicitudes internas. |
+| Lista explícita de archivos de versión | Excluir documentación y material de desarrollo del paquete. |
+
+La visibilidad de menús no es una frontera de autorización: WordPress y los plugins integrados mantienen sus responsabilidades nativas.
+
+## Pruebas y validación
+
+El CI del 12 de noviembre de 2026 registra validación y empaquetado satisfactorios de la rama de desarrollo 1.0.5. Las notas de versión asocian la etiqueta anotada con la implementación revisada en main.
+
+| Comprobación | Evidencia |
+|---|---|
+| Sintaxis PHP 8.2 y 8.5 y versión | CI satisfactorio |
+| Paquete de 14 archivos permitidos | Empaquetado satisfactorio |
+| Patrones básicos de credenciales en el paquete | Comprobación satisfactoria, cobertura limitada |
+| ZIP y SHA-256 | Workflow y artefactos registrados; hash binario no recalculado independientemente |
+| Homologación visual en producción | Aprobación histórica registrada en las notas de versión |
+
+El plan local incluye perfiles administrativos/editoriales, ausencia de dependencias, solicitudes internas, acceso, medios y rollback. El plan no demuestra la ejecución de cada escenario.
+
+[Detalles de validación](validation.md)
+
+## Resultados
+
+Implementación modular y versiones controladas. La versión 1.0.5 figura en las notas como baseline de producción aprobado. El CI demuestra validación sintáctica y empaquetado reproducible de la rama probada, no compatibilidad integral, ausencia de vulnerabilidades ni mejoras cuantitativas no medidas.
 
 ## Evidencias visuales
 
+En las capturas auténticas del 2 de diciembre de 2026 se recortó la barra administrativa y se ocultaron el nombre de cuenta y el texto del enlace específico del sitio.
+
+### Panel administrativo
+
 ![Panel administrativo personalizado](screenshots/dashboard-home-admin.png)
 
-*Panel administrativo, navegación y accesos rápidos.*
+*Identidad visual, navegación y accesos rápidos administrativos.*
+
+### Pantalla de acceso
 
 ![Pantalla de inicio de sesión personalizada](screenshots/login-screen.png)
 
 *Identidad visual y formulario nativo de WordPress.*
 
-Las imágenes ilustran la interfaz, no demuestran diferencias entre perfiles de permisos.
+Las capturas ilustran la interfaz, no una comparación de permisos. La versión y el entorno exactos no se verificaron de forma independiente.
+
+## Alcance
+
+No se realizaron nuevas pruebas en producción, homologación funcional ni auditoría completa de seguridad. El código fuente y los paquetes del plugin no se distribuyen en este caso.

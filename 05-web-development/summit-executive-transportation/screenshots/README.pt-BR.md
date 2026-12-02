@@ -15,5 +15,3 @@ Visão completa do site existente, formulário de reserva, serviços e preferên
 A captura mostra tags Google detectadas, tags de inicialização/consentimento disparadas e tags relacionadas a conversões que não dispararam no evento exibido. Ilustra a configuração e o estado da prévia, não a entrega bem-sucedida de conversões nem conformidade jurídica.
 
 ![Google Tag Manager — prévia](tag-manager-preview.png)
-
-Somente para revisão privada. A página contém marca, contatos comerciais, depoimentos e retrato publicados no site. A autorização do cliente e a revisão de direitos e privacidade são obrigatórias antes da publicação.

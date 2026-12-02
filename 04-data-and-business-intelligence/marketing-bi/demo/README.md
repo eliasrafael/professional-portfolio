@@ -4,7 +4,7 @@
 
 This independent example uses entirely synthetic data. It requires no API keys, client records, network access or external libraries.
 
-1. Download the demo folder from the repository (or clone the portfolio after public release).
+1. Download the demo folder from the repository (or clone the repository).
 2. Open `index.html` in a modern browser.
 3. Filter by day and inspect the paid, organic and data-quality metrics.
 

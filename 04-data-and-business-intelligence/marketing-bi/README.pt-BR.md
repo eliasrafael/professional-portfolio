@@ -14,7 +14,7 @@ Fontes fragmentadas e granularidades diferentes traziam riscos de duplicidade e 
 
 ## Minha atuação
 
-Conduzi tecnicamente o trabalho desde o levantamento de necessidades e desenho da solução até a integração, implementação, testes, investigação de incidentes, validação com o usuário e evolução operacional recorrente. A IA apoiou análise, implementação, revisão e documentação; decisões, validação dos números e responsabilidade pela entrega permaneceram humanas. A descrição se baseia no relatório de agosto e foi aprovada pelo proprietário do portfólio.
+Conduzi tecnicamente o trabalho desde o levantamento de necessidades e desenho da solução até a integração, implementação, testes, investigação de incidentes, validação com o usuário e evolução operacional recorrente. A IA apoiou análise, implementação, revisão e documentação; decisões, validação dos números e responsabilidade pela entrega permaneceram humanas.
 
 ## Solução e arquitetura
 
@@ -26,7 +26,7 @@ Separar processamento, armazenamento e visualização facilitou isolar falhas, r
 
 ## Projeto real — evidências visuais históricas
 
-O relatório de agosto de 2026 descreve 30 workflows publicados naquele momento. Uma captura histórica apresenta exemplos da orquestração modular; o relatório original também mostra cinco visões analíticas. São capturas históricas autênticas com nomes, logotipos e rótulos identificadores ocultados ou substituídos por rótulos genéricos quando aplicável. Os indicadores financeiros e de desempenho históricos e os gráficos reais foram preservados, não são sintéticos. O proprietário aprovou esta versão para revisão privada; a autorização para divulgar publicamente esses indicadores comerciais ainda não foi verificada. A quantidade de workflows é histórica, não um inventário atual.
+O relatório de agosto de 2026 descreve 30 workflows publicados naquele momento. Uma captura histórica apresenta exemplos da orquestração modular; o relatório original também mostra cinco visões analíticas. São capturas históricas autênticas com nomes, logotipos e rótulos identificadores ocultados ou substituídos por rótulos genéricos quando aplicável. As capturas ilustram uma etapa intermediária de desenvolvimento, anterior ao reprocessamento e à consolidação definitiva dos dados. Os valores exibidos não representam resultados comerciais finais validados; a demonstração independente utiliza dados sintéticos. A quantidade de workflows é histórica, não um inventário atual.
 
 ![Orquestração modular de workflows](screenshots/01-workflow-orchestration.png)
 
@@ -58,7 +58,7 @@ O esquema atual confirma chaves diárias, status de execução, contagem de regi
 
 ## Resultado documentado
 
-O relatório histórico registra coletas recorrentes e históricas, regras de negócio documentadas, relatórios executivos e analíticos e validação entre fonte, base consolidada e visualização final. A revisão de dezembro confirma que as estruturas de relatórios continuam existentes; quantidade atual de workflows, ativação das fontes, disponibilidade dos painéis e exatidão dos dados não foram verificadas independentemente. A galeria preserva indicadores históricos do relatório fornecido, não revalidados independentemente; não são afirmadas melhorias de negócio não medidas.
+O relatório histórico registra coletas recorrentes e históricas, regras de negócio documentadas, relatórios executivos e analíticos e validação entre fonte, base consolidada e visualização final. A revisão de dezembro confirma que as estruturas de relatórios continuam existentes; quantidade atual de workflows, ativação das fontes, disponibilidade dos painéis e exatidão dos dados não foram verificadas independentemente. A galeria ilustra uma etapa intermediária de desenvolvimento; não são afirmados resultados comerciais finais nem melhorias de negócio não medidas.
 
 ## Demonstração independente
 
@@ -66,6 +66,6 @@ Uma demo independente e offline em HTML/CSS/JavaScript utiliza campanhas e perfi
 
 [Demo and tests](demo/README.md)
 
-## Situação, segurança e limitações
+## Escopo das evidências
 
-Não houve acesso ao n8n, Supabase ou Looker Studio ao vivo nesta revisão. O PDF original, capturas sem ocultação, nomes de clientes, identificadores, exportações e workflows de produção estão excluídos. O proprietário aprovou a integração privada em 2 de dezembro de 2026. BLOQUEIO DE PUBLICAÇÃO: verificar autorização para divulgar os indicadores comerciais históricos e o risco residual de reidentificação. Se a autorização não for comprovada, substituir por visualizações sintéticas e remover material restrito de todo o histórico Git publicamente acessível antes de publicar.
+A arquitetura documentada é histórica; o funcionamento atual do n8n, Supabase e Looker Studio não foi retestado independentemente. O PDF original, capturas sem ocultação, nomes de clientes, identificadores, exportações e workflows de produção estão excluídos.

@@ -16,11 +16,11 @@ My work connects software engineering, applied AI, process automation, data anal
 
 ## Featured cases
 
-[**Rafinha Digital Dashboard — WordPress plugin modernization**](01-software-engineering/wordpress-dashboard/README.md) · PHP, WordPress, modular reconstruction and CI packaging · Owner-approved private case; publication pending.
+[**Rafinha Digital Dashboard — WordPress plugin modernization**](01-software-engineering/wordpress-dashboard/README.md) · PHP, WordPress, modular reconstruction and CI packaging.
 
-[**Marketing BI — paid and organic analytics**](04-data-and-business-intelligence/marketing-bi/README.md) · Historical case and offline synthetic-data demo · Owner-approved private case; publication gate pending.
+[**Marketing BI — paid and organic analytics**](04-data-and-business-intelligence/marketing-bi/README.md) · Historical case and offline synthetic-data demo.
 
-[**Summit Executive Transportation — reliable lead acquisition and measurement**](05-web-development/summit-executive-transportation/README.md) · Static web, Formspree, consent-aware measurement and deployment governance · Owner-approved private case; publication pending.
+[**Summit Executive Transportation — reliable lead acquisition and measurement**](05-web-development/summit-executive-transportation/README.md) · Static web, Formspree, consent-aware measurement and deployment governance.
 
 [**Responsible AI Radar — evidence-first AI evaluation**](02-artificial-intelligence/responsible-ai-radar/README.md) · Product, architecture and evaluation design · In development.
 
@@ -42,15 +42,15 @@ My work connects software engineering, applied AI, process automation, data anal
 
 ## Areas of work
 
-| Area | Focus | Portfolio status |
-|---|---|---|
-| [Software engineering](01-software-engineering/README.md) | Software architecture, application development, modernization, testing and delivery. | Case in review |
-| [Artificial intelligence](02-artificial-intelligence/README.md) | Applied AI, agent design, evaluation and responsible AI engineering. | Case in review |
-| [Automation and integrations](03-automation-and-integrations/README.md) | API integration, workflow orchestration, process automation and operational reliability. | Case in review |
-| [Data and business intelligence](04-data-and-business-intelligence/README.md) | Data ingestion, transformation, validation, reporting and dashboards. | Case in review |
-| [Web development](05-web-development/README.md) | Web applications, WordPress, front-end development and historical website layouts. | Case in review |
-| [Digital marketing and MarTech](06-digital-marketing/README.md) | Analytics instrumentation, CRM integration, marketing automation and campaign measurement. | Case in review |
-| [Academic experience](07-academic-experience/README.md) | University teaching, technical knowledge sharing and academic evaluation. | Pending review |
+| Area | Focus |
+|---|---|
+| [Software engineering](01-software-engineering/README.md) | Software architecture, application development, modernization, testing and delivery. |
+| [Artificial intelligence](02-artificial-intelligence/README.md) | Applied AI, agent design, evaluation and responsible AI engineering. |
+| [Automation and integrations](03-automation-and-integrations/README.md) | API integration, workflow orchestration, process automation and operational reliability. |
+| [Data and business intelligence](04-data-and-business-intelligence/README.md) | Data ingestion, transformation, validation, reporting and dashboards. |
+| [Web development](05-web-development/README.md) | Web applications, WordPress, front-end development and historical website layouts. |
+| [Digital marketing and MarTech](06-digital-marketing/README.md) | Analytics instrumentation, CRM integration, marketing automation and campaign measurement. |
+| [Academic experience](07-academic-experience/README.md) | University teaching, technical knowledge sharing and academic evaluation. |
 
 ## Technologies
 
@@ -58,9 +58,9 @@ PHP · JavaScript · React.js · HTML · CSS · MySQL · PostgreSQL · Supabase 
 
 ## How to read this portfolio
 
-This repository is being assembled. The sections above describe areas of professional experience and candidate material; they do not represent completed public demonstrations. Approved case studies will explain my individual contributions, architecture, trade-offs, validation and actual project status.
+This portfolio documents my individual contributions, architecture, engineering trade-offs, validation and project status. Each case distinguishes implemented work from future plans.
 
-Historical layouts and screenshots will be clearly marked as archived work. Demonstrations will use synthetic data where necessary. Client repositories, private operational records and credentials are excluded.
+Historical layouts and screenshots are identified as archived work. Independent demonstrations use synthetic data. Source repositories, operational records and credentials are not distributed.
 
 ## Contact
 

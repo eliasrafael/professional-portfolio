@@ -2,7 +2,7 @@
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Portfolio](../../README.md)
 
-> Private portfolio draft. Client identification, website images and any external publication require the client's authorization. Historical evidence through 13 November 2026; no fresh production test.
+> Historical engineering evidence through 13 November 2026.
 
 ## Context and business problem
 
@@ -32,9 +32,9 @@ Treat provider acceptance as the conversion boundary, not a URL parameter or but
 
 Historical project documentation records a real authorized form submission with confirmation and email notification on 30 October 2026, GA4 and Google Ads test events, and published GTM instrumentation. GitHub Actions on 13 November 2026 independently records a successful JavaScript syntax check, consent-template checks, asset packaging and a separate public deployment marker check for the updated static site. These are engineering outcomes, not advertising attribution or campaign performance. The deployment check fetched six public files and checked markers, not byte-for-byte equality as an acceptance gate. No current live form submission or advertising tests were performed for this portfolio.
 
-## Limitations and publication
+## Scope and limitations
 
-No CPL, ROAS, revenue, incremental leads, SEO ranking or eligible-call result is asserted. Current consent configuration in GTM, legal approval of the November policy and live campaign attribution were not independently verified. Original code, account IDs, form endpoint, tracking identifiers, customer records and private operational documentation are excluded. Two owner-selected screenshots are included for private review: the original public homepage capture and a Tag Manager preview with measurement identifiers masked. The homepage retains publicly displayed business contacts, testimonials and the chauffeur portrait; publication rights and privacy review remain pending. Public visibility remains blocked until client authorization and the final review.
+No CPL, ROAS, revenue, incremental leads, SEO ranking or eligible-call result is asserted. Current consent configuration in GTM, legal approval of the November policy and live campaign attribution were not independently verified. Original code, account IDs, form endpoint, tracking identifiers, customer records and private operational documentation are excluded. Two screenshots illustrate the homepage and Tag Manager preview, with measurement identifiers masked.
 
 ## Stack
 

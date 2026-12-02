@@ -28,8 +28,6 @@ A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, ver
 
 A captura completa apresenta hero com paisagem urbana, apresentação da empresa, cards de diferenciais e serviços, depoimentos, perguntas frequentes, chamadas para ação e rodapé de contato. Documenta a estrutura visual; envios, comportamento do accordion e desempenho de conversão não foram testados.
 
-Captura original de página completa fornecida pelo desenvolvedor em 2 de dezembro de 2026. Imagem pendente de anexação; sem capturas fabricadas. Revisão de direitos e privacidade ainda necessária.
-
 ## Roadmap individual de modernização
 
 1. Inventário somente leitura do código, CMS, dependências, integrações e hospedagem; documentar baseline e riscos.

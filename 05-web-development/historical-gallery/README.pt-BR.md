@@ -4,4 +4,4 @@
 
 [Kratos Training](../kratos-training/README.pt-BR.md) — layout original e programação; site histórico preservado após o encerramento da publicação original.
 
-Outros layouts históricos serão incluídos conforme forem enviados. A captura completa da Kratos foi revisada; anexação da imagem e revisão dos direitos de publicação permanecem pendentes.
+Outros layouts históricos serão incluídos conforme forem enviados. A captura completa da Kratos está incorporada ao case; a revisão dos direitos de publicação permanece pendente.

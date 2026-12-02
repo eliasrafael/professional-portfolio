@@ -20,14 +20,16 @@ My work connects software engineering, applied AI, process automation, data anal
 
 [**Marketing BI — paid and organic analytics**](04-data-and-business-intelligence/marketing-bi/README.md) · Historical case and offline synthetic-data demo · Owner-approved private case; publication gate pending.
 
-[**Summit Executive Transportation — reliable lead acquisition and measurement**](05-web-development/summit-executive-transportation/README.md) · Static web, Formspree, consent-aware measurement and deployment governance · Private draft.
+[**Summit Executive Transportation — reliable lead acquisition and measurement**](05-web-development/summit-executive-transportation/README.md) · Static web, Formspree, consent-aware measurement and deployment governance · Owner-approved private case; publication pending.
+
+[**Responsible AI Radar — evidence-first AI evaluation**](02-artificial-intelligence/responsible-ai-radar/README.md) · Product, architecture and evaluation design · In development.
 
 ## Areas of work
 
 | Area | Focus | Portfolio status |
 |---|---|---|
 | [Software engineering](01-software-engineering/README.md) | Software architecture, application development, modernization, testing and delivery. | Case in review |
-| [Artificial intelligence](02-artificial-intelligence/README.md) | Applied AI, agent design, evaluation and responsible AI engineering. | Pending review |
+| [Artificial intelligence](02-artificial-intelligence/README.md) | Applied AI, agent design, evaluation and responsible AI engineering. | Case in review |
 | [Automation and integrations](03-automation-and-integrations/README.md) | API integration, workflow orchestration, process automation and operational reliability. | Pending review |
 | [Data and business intelligence](04-data-and-business-intelligence/README.md) | Data ingestion, transformation, validation, reporting and dashboards. | Case in review |
 | [Web development](05-web-development/README.md) | Web applications, WordPress, front-end development and historical website layouts. | Case in review |

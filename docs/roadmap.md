@@ -7,12 +7,12 @@ Goal: a recruiter-facing central repository that shows demonstrable work without
 | 01 | Foundation, language navigation, rules and templates | Merged |
 | 02 | WordPress dashboard modernization case | Merged; language parity and final publication review pending |
 | 03 | Marketing BI case and synthetic-data demonstration | Merged privately; six revised captures; publication authorization and browser validation pending |
-| 04 | Authorized or anonymized web and measurement case | Summit case in review; two original captures included; client authorization pending |
-| 05 | Responsible AI Radar case | Pending |
+| 04 | Authorized or anonymized web and measurement case | Merged privately; client authorization pending |
+| 05 | Responsible AI Radar case | In review; architecture and evaluation design, implementation pending |
 | 06 | AI agent architecture and workflow case | Pending |
 | 07 | WordPress modernization and staging case | Pending |
 | 08 | Historical website gallery | Pending |
-| 09 | Privacy, rights, history and publication review | Pending |
+| 09 | Privacy, rights, history and publication review | Pending; remove resolved internal review notices from public-facing content, retain meaningful project limitations, separate internal governance records, and resolve restricted historical material before publication |
 | 10 | LinkedIn, GitHub profile and CV integration | Pending |
 
 ## Definition of done for a case

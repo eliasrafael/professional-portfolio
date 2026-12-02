@@ -1,37 +1,71 @@
-# Marketing BI — paid and organic analytics
+# Marketing BI & Data Automation — from API to reliable indicator
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Portfolio](../../README.md)
 
+**A real, anonymized professional case: integration, orchestration, validation and observability.**
+
 ## Overview
 
-An anonymized professional case covering the organization of daily paid and organic social media data for business reporting. The two original spreadsheet bases were inspected read-only: their metadata and selected header rows confirm daily facts, campaign/profile dimensions, objectives, indicators and execution logs. No production data rows were copied.
+The project originated from the need to monitor paid media, organic content and digital acquisition without manual reconciliation across platforms. The August 2026 case report documents an end-to-end data ecosystem. In December 2026, a read-only review of the two reporting spreadsheets directly confirmed the presence of daily fact tables, campaign/account/profile dimensions, objectives, metrics, aggregation fields and execution logs. No production rows were copied.
 
 ## Business problem
 
-The business needed comparable indicators, consistent data granularity, visibility of goals and a controlled way to diagnose incomplete or failed data loads. Paid and organic measures have different meanings and must not be blindly combined.
+Fragmented sources and different grains created risks of duplication and incorrect calculations. The objective was to provide comparable indicators and multiple levels of analysis while preserving the meaning of each metric.
 
 ## My role
 
-My contribution covers integration and automation work, data modeling, reporting and operational validation with AI-assisted engineering. The final description of individual responsibilities remains subject to owner review.
+I led the technical work from requirements and solution design through integration, implementation, testing, incident investigation, user validation and recurring operational improvements. AI supported analysis, implementation, review and documentation; decisions, numerical validation and responsibility for delivery remained human. This description is based on the August case report and remains subject to final owner approval.
 
 ## Solution and architecture
 
-The project context describes daily ingestion through n8n from Meta Ads and organic Instagram/Facebook APIs, Google Sheets reporting bases, Supabase support and Looker Studio reporting. This review directly verified the spreadsheet structures only; workflow execution, database configuration and live dashboard behavior were not independently inspected. See the architecture for that distinction.
+The historical architecture separated collection, orchestration, transformation, persistence and consumption. Sources included Meta Marketing API, organic social data, Google Ads and GA4; n8n organized workflows, global configuration, configurable load windows and daily routines; transformation included normalization, business rules, deduplication and consolidation; Google Sheets supported operational reporting and Supabase larger-volume persistence; Looker Studio delivered executive and analytical views. This is the documented August 2026 scope, not a claim that every source is still active today. The current review directly inspected only the paid and organic spreadsheet schemas.
 
-## Data quality and decisions
+Separation of processing, storage and visualization helped isolate failures, reprocess data and evolve individual layers without rebuilding the entire ecosystem.
 
-Daily keys, execution statuses, rejected-record counts and target/actual indicators are visible in the reviewed schema. The independent demo illustrates deduplication, invalid-row rejection, fail-closed conflicting keys, weighted ratios and explicit missing/zero targets. These demo rules are not claimed to be the original production implementation.
+[Architecture](architecture.md)
 
-## Verified outcome
+## Real project — historical visual evidence
 
-The verified outcome is a structured pair of reporting bases with paid and organic facts, dimensions and logs. No client figures, performance gains, completeness percentages or current service-level guarantees are asserted.
+The August 2026 report describes 30 published workflows at that time. A historical screenshot shows examples of modular workflows; the original report also shows five dashboard views. These are authentic historical captures with client identification, operational timestamps, financial/performance figures, campaign/profile names and chart data removed where applicable. The number of workflows is historical, not a current inventory. Screenshots are in Portuguese and captions are translated.
+
+![Modular workflow orchestration](screenshots/01-workflow-orchestration.png)
+
+*Independent collection modules and publication status.*
+
+| Meta Ads — executive overview | Organic — executive overview |
+|---|---|
+| ![Meta Ads — executive overview](screenshots/02-paid-executive.png) | ![Organic — executive overview](screenshots/03-organic-executive.png) |
+| Delivery, traffic, conversion, efficiency, investment and temporal/area analyses. | Followers, reach, impressions, engagement, content formats and daily/monthly evolution. |
+
+- **Insights and opportunities:** Highlights scale, efficiency and optimization opportunities.
+- **Audience and distribution:** Compares conversion across age, gender, location, placement and device.
+- **Content and publications:** Connects publication volume, reach, engagement, categories and formats.
+
+[Open the complete gallery of six historical captures](screenshots/README.md)
+
+## Engineering in practice — when failures occurred
+
+- **Limits and volume:** HTTP 429 responses, extensive payloads and spreadsheet cell limits required shorter load windows, lower load and separate destinations.
+- **Authentication:** Expired tokens interrupted collection; diagnosis focused on the failing step and credential validation.
+- **Reprocessing:** Interrupted executions were resumed in stages, preserving valid work and avoiding duplication.
+- **Consistency:** Metrics were reconciled with source platforms; summation, latest-value snapshots and calculation rules received explicit treatment.
+
+## Data quality
+
+The current schema confirms daily keys, execution statuses, rejected-record counts and target/actual indicators. The offline demonstration illustrates deduplication, invalid-row rejection, fail-closed conflicting keys, weighted ratios and explicit missing/zero targets. Its rules are independent examples, not copies of production workflows.
+
+[Data contract](data-contract.md)
+
+## Documented outcome
+
+The historical report records recurring and historical collection, documented business rules, executive and analytical reporting, and validation across source, consolidated base and final visualization. The December read-only review confirms the reporting structures still exist; the actual current workflow count, source activation, dashboard availability and data accuracy were not independently checked. No client performance figures or unmeasured business improvements are asserted.
 
 ## Independent demonstration
 
-A new, self-contained browser demo uses fictitious campaigns and profiles. Open demo/index.html locally after downloading the demo directory; no credentials, network calls or API access are needed. The demo is separate from the production pipeline. Automated logic assertions were executed in a JavaScript isolate; a browser visual test and Node CLI run remain pending.
+A separate offline HTML/CSS/JavaScript demo uses entirely fictitious campaigns and profiles. Open demo/index.html locally after downloading the demo directory. No credentials, network or APIs are required. Eleven logic assertions passed in a JavaScript isolate; a browser interaction/visual test and Node CLI run remain pending.
+
+[Demo and tests](demo/README.md)
 
 ## Status, security and limitations
 
-No live n8n, Supabase or Looker access was performed. No production changes, exports, screenshots or actual records were included. The case is pending owner review and the final privacy and publication gate.
-
-[Architecture](architecture.md) · [Data contract](data-contract.md) · [Demo and tests](demo/README.md)
+No live n8n, Supabase or Looker access was performed in this review. The original PDF, raw screenshots, client names, account identifiers, data exports and production workflows are excluded. The redacted images still require a final rights/privacy review before public visibility. The case is pending owner approval.

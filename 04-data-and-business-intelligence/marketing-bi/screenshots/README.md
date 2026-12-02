@@ -2,7 +2,7 @@
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Case](../README.md)
 
-The August 2026 report describes 30 published workflows at that time. A historical screenshot shows examples of modular workflows; the original report also shows five dashboard views. These are authentic historical captures with identifying names, logos and labels masked or replaced by generic labels where applicable. Historical financial/performance figures and chart shapes are retained, not synthetic. The number of workflows is historical, not a current inventory. Screenshots are in Portuguese and captions are translated.
+The August 2026 report describes 30 published workflows at that time. A historical screenshot shows examples of modular workflows; the original report also shows five dashboard views. These are authentic historical captures with identifying names, logos and labels masked or replaced by generic labels where applicable. The screenshots illustrate an intermediate development stage before final data reprocessing and consolidation. The displayed values are not validated final business results; the independent demo uses synthetic data. The number of workflows is historical, not a current inventory. Screenshots are in Portuguese and captions are translated.
 
 ## 1. Modular workflow orchestration
 

@@ -28,7 +28,8 @@ If confidential material is ever committed, stop publication and assess containm
 
 ## Case-specific publication blocker — Marketing BI
 
-- [ ] Obtain documented permission for public disclosure of historical commercial metrics retained in the owner-approved private screenshots, and review residual identification risks. Otherwise replace with synthetic figures and remediate all reachable Git history before any public visibility change. Private integration approval is not third-party disclosure permission.
+- [x] Owner confirmed that the six anonymized captures illustrate an intermediate development stage before final data reprocessing and consolidation; retain their visual content, without identifying the client or claiming final validated commercial results.
+- [ ] Verify remaining disclosure rights and residual reidentification risk, including earlier Git history; owner approval to present intermediate values does not independently establish third-party rights.
 
 ## Case-specific publication blocker — Summit
 

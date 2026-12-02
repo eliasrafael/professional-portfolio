@@ -2,7 +2,7 @@
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Case](../README.es.md)
 
-El informe de agosto de 2026 describe 30 workflows publicados en aquel momento. Una captura histórica muestra ejemplos de workflows modulares; el informe original también muestra cinco vistas analíticas. Son capturas históricas auténticas con nombres, logotipos y etiquetas identificativas ocultados o sustituidos por etiquetas genéricas cuando corresponde. Conservan cifras financieras y de rendimiento históricas y gráficos reales, no sintéticos. El número de workflows es histórico, no un inventario actual. Las capturas están en portugués y los pies se han traducido.
+El informe de agosto de 2026 describe 30 workflows publicados en aquel momento. Una captura histórica muestra ejemplos de workflows modulares; el informe original también muestra cinco vistas analíticas. Son capturas históricas auténticas con nombres, logotipos y etiquetas identificativas ocultados o sustituidos por etiquetas genéricas cuando corresponde. Las capturas ilustran una etapa intermedia de desarrollo anterior al reprocesamiento y la consolidación definitiva de los datos. Los valores mostrados no son resultados comerciales finales validados; la demostración independiente utiliza datos sintéticos. El número de workflows es histórico, no un inventario actual. Las capturas están en portugués y los pies se han traducido.
 
 ## 1. Orquestación modular de workflows
 

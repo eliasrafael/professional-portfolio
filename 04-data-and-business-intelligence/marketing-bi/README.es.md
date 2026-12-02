@@ -26,7 +26,7 @@ Separar procesamiento, almacenamiento y visualización facilitó aislar fallos, 
 
 ## Proyecto real — evidencias visuales históricas
 
-El informe de agosto de 2026 describe 30 workflows publicados en aquel momento. Una captura histórica muestra ejemplos de workflows modulares; el informe original también muestra cinco vistas analíticas. Son capturas históricas auténticas con nombres, logotipos y etiquetas identificativas ocultados o sustituidos por etiquetas genéricas cuando corresponde. Conservan cifras financieras y de rendimiento históricas y gráficos reales, no sintéticos. El número de workflows es histórico, no un inventario actual. Las capturas están en portugués y los pies se han traducido.
+El informe de agosto de 2026 describe 30 workflows publicados en aquel momento. Una captura histórica muestra ejemplos de workflows modulares; el informe original también muestra cinco vistas analíticas. Son capturas históricas auténticas con nombres, logotipos y etiquetas identificativas ocultados o sustituidos por etiquetas genéricas cuando corresponde. Las capturas ilustran una etapa intermedia de desarrollo anterior al reprocesamiento y la consolidación definitiva de los datos. Los valores mostrados no son resultados comerciales finales validados; la demostración independiente utiliza datos sintéticos. El número de workflows es histórico, no un inventario actual. Las capturas están en portugués y los pies se han traducido.
 
 ![Orquestación modular de workflows](screenshots/01-workflow-orchestration.png)
 
@@ -58,7 +58,7 @@ El esquema actual confirma claves diarias, estados de ejecución, recuentos de r
 
 ## Resultado documentado
 
-El informe histórico registra recopilaciones recurrentes e históricas, reglas de negocio documentadas, informes ejecutivos y analíticos y validación entre fuente, base consolidada y visualización final. La revisión de diciembre confirma que las estructuras de informes siguen existiendo; no se verificaron de forma independiente el número actual de workflows, la activación de fuentes, la disponibilidad del panel ni la exactitud de los datos. La galería conserva cifras históricas del informe aportado, no revalidadas de forma independiente; no se afirman mejoras de negocio no medidas.
+El informe histórico registra recopilaciones recurrentes e históricas, reglas de negocio documentadas, informes ejecutivos y analíticos y validación entre fuente, base consolidada y visualización final. La revisión de diciembre confirma que las estructuras de informes siguen existiendo; no se verificaron de forma independiente el número actual de workflows, la activación de fuentes, la disponibilidad del panel ni la exactitud de los datos. La galería ilustra una etapa intermedia de desarrollo; no se afirman resultados comerciales finales ni mejoras de negocio no medidas.
 
 ## Demostración independiente
 

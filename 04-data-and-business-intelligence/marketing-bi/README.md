@@ -26,7 +26,7 @@ Separation of processing, storage and visualization helped isolate failures, rep
 
 ## Real project — historical visual evidence
 
-The August 2026 report describes 30 published workflows at that time. A historical screenshot shows examples of modular workflows; the original report also shows five dashboard views. These are authentic historical captures with identifying names, logos and labels masked or replaced by generic labels where applicable. Historical financial/performance figures and chart shapes are retained, not synthetic. The number of workflows is historical, not a current inventory. Screenshots are in Portuguese and captions are translated.
+The August 2026 report describes 30 published workflows at that time. A historical screenshot shows examples of modular workflows; the original report also shows five dashboard views. These are authentic historical captures with identifying names, logos and labels masked or replaced by generic labels where applicable. The screenshots illustrate an intermediate development stage before final data reprocessing and consolidation. The displayed values are not validated final business results; the independent demo uses synthetic data. The number of workflows is historical, not a current inventory. Screenshots are in Portuguese and captions are translated.
 
 ![Modular workflow orchestration](screenshots/01-workflow-orchestration.png)
 
@@ -58,7 +58,7 @@ The current schema confirms daily keys, execution statuses, rejected-record coun
 
 ## Documented outcome
 
-The historical report records recurring and historical collection, documented business rules, executive and analytical reporting, and validation across source, consolidated base and final visualization. The December read-only review confirms the reporting structures still exist; the actual current workflow count, source activation, dashboard availability and data accuracy were not independently checked. The gallery retains historical figures from the supplied report, not independently revalidated; no unmeasured business improvements are asserted.
+The historical report records recurring and historical collection, documented business rules, executive and analytical reporting, and validation across source, consolidated base and final visualization. The December read-only review confirms the reporting structures still exist; the actual current workflow count, source activation, dashboard availability and data accuracy were not independently checked. The gallery illustrates the intermediate development stage; no final commercial results or unmeasured business improvements are asserted.
 
 ## Independent demonstration
 

@@ -1,4 +1,4 @@
-# Satc — Portal de notícias — Projetos institucionais e especializados
+# Portal Satc — evolução do portal de notícias
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Voltar à trajetória](../README.pt-BR.md)
 
@@ -10,7 +10,15 @@ Portal editorial com notícias em destaque, categorias, busca, conteúdos popula
 
 Realizei a programação e implementação deste site durante meu vínculo com a Satc. Não realizo mais sua manutenção; não atribuo a mim a autoria do design visual original.
 
-## Registro visual
+## Registro visual histórico — Portal Satc
+
+Anteriormente apresentado no domínio `portalsatc.com`, conforme meus registros históricos. O portal institucional atual é o [UniSatc](https://unisatc.com.br/). O domínio antigo é uma referência histórica, sem afirmar que permaneça ativo ou redirecione.
+
+A captura histórica mostra notícias categorizadas, busca, links de inscrições em cursos, rádio institucional e informações da estação meteorológica da Satc. O nome do arquivo identifica o registro como 2010; as datas exatas de captura e publicação não foram verificadas independentemente.
+
+![Portal Satc — portalsatc.com](screenshots/historical-portalsatc.webp)
+
+## Registro visual posterior — UniSatc (2026)
 
 Captura fornecida em dezembro de 2026, após o encerramento do meu vínculo profissional. Documenta a apresentação visual da captura fornecida, não a autoria exclusiva do conteúdo ou layout atual.
 

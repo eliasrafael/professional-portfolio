@@ -18,7 +18,7 @@ The project also needed to preserve editorial workflows while avoiding unnecessa
 
 ## My role
 
-I participated in the requirements, implementation decisions, technical review and validation of the AI-assisted reconstruction. The process combined specification-driven implementation, incremental delivery, human review and release preparation. The work is presented as AI-assisted engineering rather than as exclusively hand-written code. The exact division of individual contributions remains subject to final owner review.
+I participated in the requirements, implementation decisions, technical review and validation of the AI-assisted reconstruction. The process combined specification-driven implementation, incremental delivery, human review and release preparation. The work is presented as AI-assisted engineering rather than as exclusively hand-written code.
 
 ## Solution
 
@@ -76,7 +76,7 @@ No quantitative performance, productivity or business-impact metrics are asserte
 
 ## Visual evidence
 
-Two authentic screenshots supplied by the project owner on 2 December 2026 illustrate the implemented interface. The administrative toolbar was cropped, and the account name and site-specific return-link text were masked. No interface features were reconstructed. The exact version and environment of these captures were not independently verified.
+Two authentic screenshots dated 2 December 2026 illustrate the implemented interface. The administrative toolbar was cropped, and the account name and site-specific return-link text were masked. No interface features were reconstructed. The exact version and environment of these captures were not independently verified.
 
 ### Administrative dashboard
 
@@ -96,7 +96,7 @@ These images demonstrate the visual interface, not a comparison of permission le
 
 The latest release observed during this review is v1.0.5. Historical documentation describes earlier preparation phases and is not a substitute for the latest release metadata. No fresh deployment, production access, functional acceptance run or full code/security audit was performed for this case.
 
-The original source repository and release packages remain private. Public distribution of the plugin is outside this case until licensing and asset rights are explicitly reviewed. This documentation is prepared for owner review before portfolio publication.
+The original source repository and release packages remain private. The plugin itself is not distributed with this case.
 
 ## Attribution
 

@@ -16,11 +16,11 @@ Mi trabajo conecta ingeniería de software, IA aplicada, automatización de proc
 
 ## Casos destacados
 
-[**Rafinha Digital Dashboard — Modernización de plugin WordPress**](01-software-engineering/wordpress-dashboard/README.es.md) · Caso privado aprobado; publicación pendiente.
+[**Rafinha Digital Dashboard — Modernización de plugin WordPress**](01-software-engineering/wordpress-dashboard/README.es.md) · Ingeniería, implementación y validación.
 
-[**Marketing BI — analítica de medios de pago y orgánicos**](04-data-and-business-intelligence/marketing-bi/README.es.md) · Caso histórico y demo sintética · Aprobado en privado; publicación pendiente.
+[**Marketing BI — analítica de medios de pago y orgánicos**](04-data-and-business-intelligence/marketing-bi/README.es.md) · Caso histórico y demo sintética.
 
-[**Summit Executive Transportation — captación fiable y medición**](05-web-development/summit-executive-transportation/README.es.md) · Caso privado aprobado; publicación pendiente.
+[**Summit Executive Transportation — captación fiable y medición**](05-web-development/summit-executive-transportation/README.es.md) · Ingeniería, implementación y validación.
 
 [**Responsible AI Radar — evaluación de IA basada en evidencias**](02-artificial-intelligence/responsible-ai-radar/README.es.md) · Diseño de producto, arquitectura y evaluación · En desarrollo.
 
@@ -44,13 +44,13 @@ Mi trabajo conecta ingeniería de software, IA aplicada, automatización de proc
 
 | Área | Estado |
 |---|---|
-| [Ingeniería de software](01-software-engineering/README.md) | Caso en revisión |
-| [Inteligencia artificial](02-artificial-intelligence/README.md) | Caso en revisión |
-| [Automatización e integraciones](03-automation-and-integrations/README.md) | Caso en revisión |
-| [Datos y Business Intelligence](04-data-and-business-intelligence/README.md) | Caso en revisión |
-| [Desarrollo web](05-web-development/README.md) | Caso en revisión |
-| [Marketing digital y MarTech](06-digital-marketing/README.md) | Caso en revisión |
-| [Experiencia académica](07-academic-experience/README.md) | Pendiente de revisión |
+| [Ingeniería de software](01-software-engineering/README.md) | Documentado |
+| [Inteligencia artificial](02-artificial-intelligence/README.md) | Documentado |
+| [Automatización e integraciones](03-automation-and-integrations/README.md) | Documentado |
+| [Datos y Business Intelligence](04-data-and-business-intelligence/README.md) | Documentado |
+| [Desarrollo web](05-web-development/README.md) | Documentado |
+| [Marketing digital y MarTech](06-digital-marketing/README.md) | Documentado |
+| [Experiencia académica](07-academic-experience/README.md) | Trayectoria académica |
 
 ## Tecnologías
 
@@ -58,6 +58,6 @@ PHP · JavaScript · React.js · HTML · CSS · MySQL · PostgreSQL · Supabase 
 
 ## Alcance
 
-Portafolio en preparación. Los casos aprobados documentarán mi contribución, arquitectura, decisiones técnicas, validaciones y estado real. Las capturas históricas se identificarán como tales y las demostraciones utilizarán datos sintéticos cuando corresponda. No se publicarán credenciales ni datos privados de clientes.
+Este portafolio reúne mis contribuciones, arquitectura, decisiones técnicas, resultados y estado de cada proyecto. Las capturas históricas se identifican como tales y las demostraciones independientes utilizan datos sintéticos.
 
 Contacto profesional a través de LinkedIn.

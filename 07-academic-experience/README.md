@@ -1,9 +1,3 @@
 # Academic experience
 
-University teaching, technical knowledge sharing and academic evaluation.
-
-**Status:** pending review. No case studies or demonstrations are published in this section yet.
-
-Candidate scope: Teaching overview and selected topics without student records.
-
-[Return to portfolio](../README.md)
+University-level teaching and academic evaluation are part of my professional background, complementing my work in software engineering, digital marketing and technology. See the [professional overview](../README.md) for education and experience.

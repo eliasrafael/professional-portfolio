@@ -17,5 +17,3 @@ Captura de desenvolvimento sem data confirmada, com conteúdo provisório visív
 Em março de 2024, a Associação Brasileira do Carvão Mineral (ABCM) passou a se chamar Associação Brasileira do Carbono Sustentável (ABCS), conforme notícia publicada pela Satc em 5 de março de 2024. [Comunicado institucional](https://unisatc.com.br/abcm-agora-e-abcs/). A captura histórica preserva a marca ABCM e não representa um redesign posterior da ABCS.
 
 ![ABCM — historical branding](screenshots/homepage.webp)
-
-Somente revisão privada. Marcas, fotografias, pessoas (inclusive possíveis menores), materiais de eventos e conteúdo editorial de terceiros exigem revisão de direitos e privacidade antes da publicação. Não são afirmados testes operacionais atuais, inspeção de código ou versões tecnológicas.

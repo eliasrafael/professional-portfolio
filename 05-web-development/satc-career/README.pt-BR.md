@@ -48,5 +48,3 @@ Exploração de cursos, chamadas para matrículas, informações institucionais 
 - [ABCS (antiga ABCM)](abcm/README.pt-BR.md) — Interface institucional com missão, notícias, associados, eventos e contato. Textos provisórios visíveis identificam registro de desenvolvimento; não se afirma publicação final.
 
 [Evidence provenance](provenance.md)
-
-Somente revisão privada. Marcas, fotografias, pessoas (inclusive possíveis menores), materiais de eventos e conteúdo editorial de terceiros exigem revisão de direitos e privacidade antes da publicação. Não são afirmados testes operacionais atuais, inspeção de código ou versões tecnológicas.

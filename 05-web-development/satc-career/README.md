@@ -48,5 +48,3 @@ Course discovery, enrollment calls to action, institutional information and news
 - [ABCS (formerly ABCM)](abcm/README.md) — Institutional interface with mission, news, membership, events and contact sections. Visible placeholder text identifies this as a development-stage visual record; final launch is not claimed.
 
 [Evidence provenance](provenance.md)
-
-Private review only. Third-party branding, photographs, people (including potential minors), event material, and editorial content require rights and privacy review before public release. No current operational tests, source inspection or technology-version claims are made.

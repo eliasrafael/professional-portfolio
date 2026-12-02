@@ -2,8 +2,6 @@
 
 API integration, workflow orchestration, process automation and operational reliability.
 
-**Status:** pending review. No case studies or demonstrations are published in this section yet.
-
-Candidate scope: Independent integration and workflow demonstrations.
+- [Bela — agent orchestration and content automation](../02-artificial-intelligence/bela-openclaw/README.md) — model-assisted workflows, integration and operational governance.
 
 [Return to portfolio](../README.md)

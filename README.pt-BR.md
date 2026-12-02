@@ -24,13 +24,15 @@ Minha atuação conecta engenharia de software, IA aplicada, automação de proc
 
 [**Responsible AI Radar — avaliação de IA baseada em evidências**](02-artificial-intelligence/responsible-ai-radar/README.pt-BR.md) · Produto, arquitetura e desenho de avaliações · Em desenvolvimento.
 
+[**Bela — orquestração de agentes e automação de conteúdo**](02-artificial-intelligence/bela-openclaw/README.pt-BR.md) · OpenClaw, n8n, Supabase e governança operacional · Em desenvolvimento.
+
 ## Áreas do portfólio
 
 | Área | Situação |
 |---|---|
 | [Engenharia de software](01-software-engineering/README.md) | Case em revisão |
 | [Inteligência artificial](02-artificial-intelligence/README.md) | Case em revisão |
-| [Automação e integrações](03-automation-and-integrations/README.md) | Pendente de revisão |
+| [Automação e integrações](03-automation-and-integrations/README.md) | Case em revisão |
 | [Dados e Business Intelligence](04-data-and-business-intelligence/README.md) | Case em revisão |
 | [Desenvolvimento web](05-web-development/README.md) | Case em revisão |
 | [Marketing digital e MarTech](06-digital-marketing/README.md) | Case em revisão |

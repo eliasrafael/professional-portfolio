@@ -24,13 +24,15 @@ Mi trabajo conecta ingeniería de software, IA aplicada, automatización de proc
 
 [**Responsible AI Radar — evaluación de IA basada en evidencias**](02-artificial-intelligence/responsible-ai-radar/README.es.md) · Diseño de producto, arquitectura y evaluación · En desarrollo.
 
+[**Bela — orquestación de agentes y automatización de contenidos**](02-artificial-intelligence/bela-openclaw/README.es.md) · OpenClaw, n8n, Supabase y gobernanza operativa · En desarrollo.
+
 ## Áreas del portafolio
 
 | Área | Estado |
 |---|---|
 | [Ingeniería de software](01-software-engineering/README.md) | Caso en revisión |
 | [Inteligencia artificial](02-artificial-intelligence/README.md) | Caso en revisión |
-| [Automatización e integraciones](03-automation-and-integrations/README.md) | Pendiente de revisión |
+| [Automatización e integraciones](03-automation-and-integrations/README.md) | Caso en revisión |
 | [Datos y Business Intelligence](04-data-and-business-intelligence/README.md) | Caso en revisión |
 | [Desarrollo web](05-web-development/README.md) | Caso en revisión |
 | [Marketing digital y MarTech](06-digital-marketing/README.md) | Caso en revisión |

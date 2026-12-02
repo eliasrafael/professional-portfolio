@@ -24,13 +24,15 @@ My work connects software engineering, applied AI, process automation, data anal
 
 [**Responsible AI Radar — evidence-first AI evaluation**](02-artificial-intelligence/responsible-ai-radar/README.md) · Product, architecture and evaluation design · In development.
 
+[**Bela — agent orchestration and content automation**](02-artificial-intelligence/bela-openclaw/README.md) · OpenClaw, n8n, Supabase and operational governance · In development.
+
 ## Areas of work
 
 | Area | Focus | Portfolio status |
 |---|---|---|
 | [Software engineering](01-software-engineering/README.md) | Software architecture, application development, modernization, testing and delivery. | Case in review |
 | [Artificial intelligence](02-artificial-intelligence/README.md) | Applied AI, agent design, evaluation and responsible AI engineering. | Case in review |
-| [Automation and integrations](03-automation-and-integrations/README.md) | API integration, workflow orchestration, process automation and operational reliability. | Pending review |
+| [Automation and integrations](03-automation-and-integrations/README.md) | API integration, workflow orchestration, process automation and operational reliability. | Case in review |
 | [Data and business intelligence](04-data-and-business-intelligence/README.md) | Data ingestion, transformation, validation, reporting and dashboards. | Case in review |
 | [Web development](05-web-development/README.md) | Web applications, WordPress, front-end development and historical website layouts. | Case in review |
 | [Digital marketing and MarTech](06-digital-marketing/README.md) | Analytics instrumentation, CRM integration, marketing automation and campaign measurement. | Case in review |

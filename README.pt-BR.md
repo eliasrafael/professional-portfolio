@@ -38,6 +38,8 @@ Minha atuação conecta engenharia de software, IA aplicada, automação de proc
 
 [**Kratos Training — desenvolvimento web histórico**](05-web-development/kratos-training/README.pt-BR.md) · Projeto contratado arquivado.
 
+[**Satc — trajetória profissional em desenvolvimento web (2006–2025)**](05-web-development/satc-career/README.pt-BR.md) · Programação web institucional, gerações de interfaces arquivadas e sites especializados durante meu vínculo profissional.
+
 ## Áreas do portfólio
 
 | Área | Situação |

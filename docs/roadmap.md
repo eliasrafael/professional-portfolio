@@ -11,7 +11,7 @@ Goal: a recruiter-facing central repository that shows demonstrable work without
 | 05 | Responsible AI Radar case | Merged; architecture and evaluation design, implementation pending |
 | 06 | AI agent architecture and workflow case | Merged; historical evidence, stabilization pending; optional visual evidence |
 | 07 | Original portal design/development and WordPress evolution | Merged; original authorship confirmed; public homepage capture added for review; selective dry run evidenced; fresh visual validation and production release pending; monetization and dynamic rankings future scope |
-| 08 | Client website cases and historical gallery | Merged privately; four independent modernization cases and Kratos Training historical case; five supplied captures embedded in all three language versions and verified by blob hashes; additional layouts and publication rights review pending |
+| 08 | Client website cases and historical gallery | Merged privately; four independent modernization cases, Kratos Training and Satc career trajectory (2006–2025), including three Portal Satc generations; final rights and privacy review pending |
 | 09 | Privacy, rights, history and publication review | Pending; remove resolved internal review notices from public-facing content, retain meaningful project limitations, separate internal governance records, and resolve restricted historical material before publication |
 | 10 | LinkedIn, GitHub profile and CV integration | Pending |
 

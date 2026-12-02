@@ -36,6 +36,8 @@ Mi trabajo conecta ingeniería de software, IA aplicada, automatización de proc
 
 [**Leste55 — Desarrollo original y evolución continua**](05-web-development/leste55/README.es.md) · Implementación HTML de diseño proporcionado y programación; modernización prevista.
 
+[**Kratos Training — diseño y desarrollo web histórico**](05-web-development/kratos-training/README.es.md) · Proyecto contratado archivado.
+
 ## Áreas del portafolio
 
 | Área | Estado |

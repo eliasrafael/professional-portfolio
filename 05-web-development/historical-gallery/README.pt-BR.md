@@ -1,7 +1,7 @@
 # Galeria histórica de sites
 
-[English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Projetos web selecionados](../website-projects/README.pt-BR.md)
+[English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Portfolio](../../README.pt-BR.md)
 
-Os layouts e as capturas originais serão catalogados com nome, data aproximada, contribuição, proveniência e direitos de publicação. Segundo o desenvolvedor, um site completo foi preservado em outro endereço de hospedagem após o encerramento da publicação original. Ainda faltam confirmar o nome e as evidências visuais; o endereço temporário não integra a galeria destinada a recrutadores.
+[Kratos Training](../kratos-training/README.pt-BR.md) — layout original e programação; site histórico preservado após o encerramento da publicação original.
 
-**Nenhuma imagem histórica foi recebida nesta revisão; não são fabricadas evidências visuais.**
+Outros layouts históricos serão incluídos conforme forem enviados. A captura completa da Kratos foi revisada; anexação da imagem e revisão dos direitos de publicação permanecem pendentes.

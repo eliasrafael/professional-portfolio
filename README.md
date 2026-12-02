@@ -36,6 +36,8 @@ My work connects software engineering, applied AI, process automation, data anal
 
 [**Leste55 — Original development and continuous evolution**](05-web-development/leste55/README.md) · HTML implementation from supplied design and programming; planned modernization.
 
+[**Kratos Training — historical website design and development**](05-web-development/kratos-training/README.md) · Archived commissioned project.
+
 ## Areas of work
 
 | Area | Focus | Portfolio status |

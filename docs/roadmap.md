@@ -11,7 +11,7 @@ Goal: a recruiter-facing central repository that shows demonstrable work without
 | 05 | Responsible AI Radar case | Merged; architecture and evaluation design, implementation pending |
 | 06 | AI agent architecture and workflow case | Merged; historical evidence, stabilization pending; optional visual evidence |
 | 07 | Original portal design/development and WordPress evolution | Merged; original authorship confirmed; selective dry run evidenced; fresh visual validation and production release pending; monetization and dynamic rankings future scope |
-| 08 | Client website cases and historical gallery | In review; four commissioned project entries drafted; archived layouts and project identity pending |
+| 08 | Client website cases and historical gallery | In review; four independent modernization cases and Kratos Training historical case; five original captures reviewed, image upload pending; additional layouts pending |
 | 09 | Privacy, rights, history and publication review | Pending; remove resolved internal review notices from public-facing content, retain meaningful project limitations, separate internal governance records, and resolve restricted historical material before publication |
 | 10 | LinkedIn, GitHub profile and CV integration | Pending |
 
@@ -32,4 +32,4 @@ Do not publish placeholders as completed work. Before release, replace empty sec
 
 - Assess Descomplicando Visto, CCar Multimarcas, Educador de Cães and Leste55 for individual modernization cycles, following the staging/review/approval approach of the tourism portal. Do not deploy or modify any source website as part of this portfolio phase.
 - Farrinha Produções: plan an independent services and portfolio website for commercial inquiries. Domain supplied by owner: https://farrinhaproducoes.com.br/. No completed redesign claimed.
-- Preserve the alternate-hosted historical website; confirm project name and review original visuals before publishing. Do not expose the temporary hosting address without owner approval.
+- Preserve the alternate-hosted Kratos Training historical website; review image rights before publishing. Do not expose the temporary hosting address without owner approval.

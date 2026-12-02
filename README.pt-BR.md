@@ -36,6 +36,8 @@ Minha atuação conecta engenharia de software, IA aplicada, automação de proc
 
 [**Leste55 — Desenvolvimento original e evolução contínua**](05-web-development/leste55/README.pt-BR.md) · Implementação HTML de layout fornecido e programação; modernização planejada.
 
+[**Kratos Training — desenvolvimento web histórico**](05-web-development/kratos-training/README.pt-BR.md) · Projeto contratado arquivado.
+
 ## Áreas do portfólio
 
 | Área | Situação |

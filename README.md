@@ -20,6 +20,8 @@ My work connects software engineering, applied AI, process automation, data anal
 
 [**Marketing BI — paid and organic analytics**](04-data-and-business-intelligence/marketing-bi/README.md) · Historical case and offline synthetic-data demo · Owner-approved private case; publication gate pending.
 
+[**Summit Executive Transportation — reliable lead acquisition and measurement**](05-web-development/summit-executive-transportation/README.md) · Static web, Formspree, consent-aware measurement and deployment governance · Private draft.
+
 ## Areas of work
 
 | Area | Focus | Portfolio status |
@@ -28,8 +30,8 @@ My work connects software engineering, applied AI, process automation, data anal
 | [Artificial intelligence](02-artificial-intelligence/README.md) | Applied AI, agent design, evaluation and responsible AI engineering. | Pending review |
 | [Automation and integrations](03-automation-and-integrations/README.md) | API integration, workflow orchestration, process automation and operational reliability. | Pending review |
 | [Data and business intelligence](04-data-and-business-intelligence/README.md) | Data ingestion, transformation, validation, reporting and dashboards. | Case in review |
-| [Web development](05-web-development/README.md) | Web applications, WordPress, front-end development and historical website layouts. | Pending review |
-| [Digital marketing and MarTech](06-digital-marketing/README.md) | Analytics instrumentation, CRM integration, marketing automation and campaign measurement. | Pending review |
+| [Web development](05-web-development/README.md) | Web applications, WordPress, front-end development and historical website layouts. | Case in review |
+| [Digital marketing and MarTech](06-digital-marketing/README.md) | Analytics instrumentation, CRM integration, marketing automation and campaign measurement. | Case in review |
 | [Academic experience](07-academic-experience/README.md) | University teaching, technical knowledge sharing and academic evaluation. | Pending review |
 
 ## Technologies

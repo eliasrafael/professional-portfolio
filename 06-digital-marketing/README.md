@@ -2,8 +2,7 @@
 
 Analytics instrumentation, CRM integration, marketing automation and campaign measurement.
 
-**Status:** pending review. No case studies or demonstrations are published in this section yet.
-
-Candidate scope: Authorized or anonymized measurement and MarTech cases.
+- [Summit Executive Transportation — conversion measurement](../05-web-development/summit-executive-transportation/README.md) — technical measurement case, private draft.
+- [Marketing BI](../04-data-and-business-intelligence/marketing-bi/README.md) — historical case and independent synthetic-data demo, publication gate pending.
 
 [Return to portfolio](../README.md)

@@ -29,3 +29,7 @@ If confidential material is ever committed, stop publication and assess containm
 ## Case-specific publication blocker — Marketing BI
 
 - [ ] Obtain documented permission for public disclosure of historical commercial metrics retained in the owner-approved private screenshots, and review residual identification risks. Otherwise replace with synthetic figures and remediate all reachable Git history before any public visibility change. Private integration approval is not third-party disclosure permission.
+
+## Case-specific publication blocker — Summit
+
+- [ ] Obtain client authorization for name, website URL, brand, images and public case details, or anonymize and remove restricted material from reachable history before publication. No original source, passenger records, account IDs or provider endpoints in the case. Public website availability does not imply publication permission.

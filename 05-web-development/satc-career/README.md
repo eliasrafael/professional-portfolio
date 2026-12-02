@@ -39,7 +39,7 @@ Course discovery, enrollment calls to action, institutional information and news
 ## Institutional and specialized projects
 
 - [Satc / UniSatc](institutional-portal/README.md) — Institutional portal showing educational offerings, enrollment calls to action, course cards, indicators and news.
-- [Satc — Portal de notícias](news-portal/README.md) — Editorial portal with featured stories, categorized news, search, popular articles and podcast sections.
+- [Portal Satc — news portal evolution (formerly portalsatc.com)](news-portal/README.md) — Editorial portal with featured stories, categorized news, search, popular articles and podcast sections.
 - [Satc — Centro Tecnológico](technology-center/README.md) — Specialized institutional site showing technology services, thematic sections and contact information.
 - [HubOffice](huboffice/README.md) — Innovation and entrepreneurship site presenting Cocreation Lab, Colearning, Cobusiness, partners and contact.
 - [Simpósio de Aplicações para Engenharia](engineering-symposium/README.md) — Academic event site showing event navigation, a dated article and organizers and sponsors. The article displays September 2023; this is not an independently established development date.

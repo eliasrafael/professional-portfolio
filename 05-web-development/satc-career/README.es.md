@@ -39,7 +39,7 @@ Exploración de cursos, llamadas a matrícula, información institucional y noti
 ## Proyectos institucionales y especializados
 
 - [Satc / UniSatc](institutional-portal/README.es.md) — Portal institucional con oferta educativa, llamadas a matrícula, tarjetas de cursos, indicadores y noticias.
-- [Satc — Portal de notícias](news-portal/README.es.md) — Portal editorial con noticias destacadas, categorías, búsqueda, artículos populares y secciones de podcast.
+- [Portal Satc — evolución del portal de noticias (antes portalsatc.com)](news-portal/README.es.md) — Portal editorial con noticias destacadas, categorías, búsqueda, artículos populares y secciones de podcast.
 - [Satc — Centro Tecnológico](technology-center/README.es.md) — Sitio institucional especializado con servicios tecnológicos, secciones temáticas e información de contacto.
 - [HubOffice](huboffice/README.es.md) — Sitio de innovación y emprendimiento que presenta Cocreation Lab, Colearning, Cobusiness, socios y contacto.
 - [Simpósio de Aplicações para Engenharia](engineering-symposium/README.es.md) — Sitio de evento académico con navegación, artículo fechado y organizadores y patrocinadores. El artículo muestra septiembre de 2023; no acredita una fecha de desarrollo.

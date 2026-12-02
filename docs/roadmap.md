@@ -4,8 +4,8 @@ Goal: a recruiter-facing central repository that shows demonstrable work without
 
 | Phase | Deliverable | Status |
 |---|---|---|
-| 01 | Foundation, language navigation, rules and templates | In review |
-| 02 | WordPress dashboard modernization case | Pending source audit |
+| 01 | Foundation, language navigation, rules and templates | Merged |
+| 02 | WordPress dashboard modernization case | Draft in review; two redacted screenshots included |
 | 03 | Marketing BI case and synthetic-data demonstration | Pending |
 | 04 | Authorized or anonymized web and measurement case | Pending |
 | 05 | Responsible AI Radar case | Pending |

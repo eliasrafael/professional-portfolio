@@ -14,11 +14,15 @@ Software professional with over 19 years of experience in technology, web develo
 
 My work connects software engineering, applied AI, process automation, data analytics and MarTech. I value responsible AI-assisted development, clear specifications, human review and verifiable results.
 
+## Featured case
+
+[**Rafinha Digital Dashboard — WordPress plugin modernization**](01-software-engineering/wordpress-dashboard/README.md) · PHP, WordPress, modular reconstruction and CI packaging · Draft under owner review.
+
 ## Areas of work
 
 | Area | Focus | Portfolio status |
 |---|---|---|
-| [Software engineering](01-software-engineering/README.md) | Software architecture, application development, modernization, testing and delivery. | Pending review |
+| [Software engineering](01-software-engineering/README.md) | Software architecture, application development, modernization, testing and delivery. | Case in review |
 | [Artificial intelligence](02-artificial-intelligence/README.md) | Applied AI, agent design, evaluation and responsible AI engineering. | Pending review |
 | [Automation and integrations](03-automation-and-integrations/README.md) | API integration, workflow orchestration, process automation and operational reliability. | Pending review |
 | [Data and business intelligence](04-data-and-business-intelligence/README.md) | Data ingestion, transformation, validation, reporting and dashboards. | Pending review |

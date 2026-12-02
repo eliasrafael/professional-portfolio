@@ -14,11 +14,15 @@ Profesional con más de 19 años de experiencia en tecnología, desarrollo web, 
 
 Mi trabajo conecta ingeniería de software, IA aplicada, automatización de procesos, análisis de datos y MarTech. Defiendo el desarrollo asistido por IA con especificaciones claras, revisión humana y resultados verificables.
 
+## Caso destacado
+
+[**Rafinha Digital Dashboard — Modernización de plugin WordPress**](01-software-engineering/wordpress-dashboard/README.es.md) · Borrador pendiente de revisión.
+
 ## Áreas del portafolio
 
 | Área | Estado |
 |---|---|
-| [Ingeniería de software](01-software-engineering/README.md) | Pendiente de revisión |
+| [Ingeniería de software](01-software-engineering/README.md) | Caso en revisión |
 | [Inteligencia artificial](02-artificial-intelligence/README.md) | Pendiente de revisión |
 | [Automatización e integraciones](03-automation-and-integrations/README.md) | Pendiente de revisión |
 | [Datos y Business Intelligence](04-data-and-business-intelligence/README.md) | Pendiente de revisión |

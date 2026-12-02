@@ -2,8 +2,8 @@
 
 Software architecture, application development, modernization, testing and delivery.
 
-**Status:** pending review. No case studies or demonstrations are published in this section yet.
+## Case studies
 
-Candidate scope: WordPress dashboard modernization; selected engineering examples.
+- [Rafinha Digital Dashboard — WordPress plugin modernization](wordpress-dashboard/README.md) — implementation and CI evidence reviewed; owner approval pending.
 
 [Return to portfolio](../README.md)

@@ -2,8 +2,6 @@
 
 Data ingestion, transformation, validation, reporting and dashboards.
 
-**Status:** pending review. No case studies or demonstrations are published in this section yet.
-
-Candidate scope: Marketing BI demonstration with synthetic data.
+- [Marketing BI — paid and organic analytics](marketing-bi/README.md) — anonymized case and independent synthetic demo, pending owner review.
 
 [Return to portfolio](../README.md)

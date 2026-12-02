@@ -20,14 +20,16 @@ Minha atuação conecta engenharia de software, IA aplicada, automação de proc
 
 [**Marketing BI — análise de mídia paga e orgânica**](04-data-and-business-intelligence/marketing-bi/README.pt-BR.md) · Case histórico e demo sintética · Aprovado em privado; publicação pendente.
 
-[**Summit Executive Transportation — aquisição confiável e mensuração**](05-web-development/summit-executive-transportation/README.pt-BR.md) · Rascunho privado.
+[**Summit Executive Transportation — aquisição confiável e mensuração**](05-web-development/summit-executive-transportation/README.pt-BR.md) · Case privado aprovado; publicação pendente.
+
+[**Responsible AI Radar — avaliação de IA baseada em evidências**](02-artificial-intelligence/responsible-ai-radar/README.pt-BR.md) · Produto, arquitetura e desenho de avaliações · Em desenvolvimento.
 
 ## Áreas do portfólio
 
 | Área | Situação |
 |---|---|
 | [Engenharia de software](01-software-engineering/README.md) | Case em revisão |
-| [Inteligência artificial](02-artificial-intelligence/README.md) | Pendente de revisão |
+| [Inteligência artificial](02-artificial-intelligence/README.md) | Case em revisão |
 | [Automação e integrações](03-automation-and-integrations/README.md) | Pendente de revisão |
 | [Dados e Business Intelligence](04-data-and-business-intelligence/README.md) | Case em revisão |
 | [Desenvolvimento web](05-web-development/README.md) | Case em revisão |

@@ -2,8 +2,6 @@
 
 Applied AI, agent design, evaluation and responsible AI engineering.
 
-**Status:** pending review. No case studies or demonstrations are published in this section yet.
-
-Candidate scope: Responsible AI Radar; sanitized agent architecture demonstrations.
+- [Responsible AI Radar — evidence-first AI evaluation](responsible-ai-radar/README.md) — architecture and evaluation design, in development.
 
 [Return to portfolio](../README.md)

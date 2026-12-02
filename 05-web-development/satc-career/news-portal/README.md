@@ -18,6 +18,12 @@ The historical capture shows categorized news, search, education enrollment link
 
 ![Portal Satc — portalsatc.com](screenshots/historical-portalsatc.webp)
 
+## Additional historical layout record
+
+This record shows a list-based news layout with editorial navigation, institutional radio, meteorological information, latest and most-read news, and a footer. I recall this layout as preceding the version identified in the archive as 2010. However, the visible article is dated 15 March 2016, and the footer also refers to 2016. The layout's development chronology is therefore based on my recollection; the exact date of creation, capture and launch is not established.
+
+![Additional historical Portal Satc layout](screenshots/historical-layout-additional.webp)
+
 ## Later visual record — UniSatc (2026)
 
 Capture supplied in December 2026, after my employment ended. It documents the visual presentation at the time of the supplied capture, not exclusive authorship of the current content or layout.

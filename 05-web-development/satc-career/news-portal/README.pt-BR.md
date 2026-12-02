@@ -18,6 +18,12 @@ A captura histórica mostra notícias categorizadas, busca, links de inscriçõe
 
 ![Portal Satc — portalsatc.com](screenshots/historical-portalsatc.webp)
 
+## Registro histórico adicional de layout
+
+Este registro apresenta um layout de notícias em lista, com navegação editorial, rádio institucional, informações meteorológicas, últimas notícias e mais lidas, além de rodapé. Recordo esse layout como anterior à versão identificada no acervo como 2010. Entretanto, a notícia visível é de 15 de março de 2016, e o rodapé também faz referência a 2016. Assim, a sequência de desenvolvimento se baseia na minha lembrança; as datas exatas de criação, captura e publicação não estão estabelecidas.
+
+![Layout histórico adicional do Portal Satc](screenshots/historical-layout-additional.webp)
+
 ## Registro visual posterior — UniSatc (2026)
 
 Captura fornecida em dezembro de 2026, após o encerramento do meu vínculo profissional. Documenta a apresentação visual da captura fornecida, não a autoria exclusiva do conteúdo ou layout atual.

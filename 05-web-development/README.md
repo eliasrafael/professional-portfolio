@@ -13,4 +13,6 @@ Web applications, WordPress, front-end development and historical website layout
 - [Kratos Training — historical website design and development](kratos-training/README.md) — original commissioned delivery, archived website.
 - [Historical website gallery](historical-gallery/README.md) — additional historical layouts awaiting intake and rights review.
 
+- [Satc — professional web development trajectory (2006–2025)](satc-career/README.md) — institutional programming, chronological archive and eight specialized project records.
+
 [Return to portfolio](../README.md)

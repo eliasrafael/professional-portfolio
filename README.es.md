@@ -38,6 +38,8 @@ Mi trabajo conecta ingeniería de software, IA aplicada, automatización de proc
 
 [**Kratos Training — diseño y desarrollo web histórico**](05-web-development/kratos-training/README.es.md) · Proyecto contratado archivado.
 
+[**Satc — trayectoria profesional de desarrollo web (2006–2025)**](05-web-development/satc-career/README.es.md) · Programación web institucional, generaciones de interfaces archivadas y sitios especializados durante mi empleo.
+
 ## Áreas del portafolio
 
 | Área | Estado |

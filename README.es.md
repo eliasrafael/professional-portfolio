@@ -16,11 +16,11 @@ Mi trabajo conecta ingeniería de software, IA aplicada, automatización de proc
 
 ## Casos destacados
 
-[**Rafinha Digital Dashboard — Modernización de plugin WordPress**](01-software-engineering/wordpress-dashboard/README.es.md) · Ingeniería, implementación y validación.
+[**Rafinha Digital Dashboard — Modernización de plugin WordPress**](01-software-engineering/wordpress-dashboard/README.es.md) · PHP, WordPress, reconstrucción modular y empaquetado CI.
 
 [**Marketing BI — analítica de medios de pago y orgánicos**](04-data-and-business-intelligence/marketing-bi/README.es.md) · Caso histórico y demo sintética.
 
-[**Summit Executive Transportation — captación fiable y medición**](05-web-development/summit-executive-transportation/README.es.md) · Ingeniería, implementación y validación.
+[**Summit Executive Transportation — captación fiable y medición**](05-web-development/summit-executive-transportation/README.es.md) · Web estática, Formspree, medición con consentimiento y gobernanza de despliegue.
 
 [**Responsible AI Radar — evaluación de IA basada en evidencias**](02-artificial-intelligence/responsible-ai-radar/README.es.md) · Diseño de producto, arquitectura y evaluación · En desarrollo.
 
@@ -42,15 +42,15 @@ Mi trabajo conecta ingeniería de software, IA aplicada, automatización de proc
 
 ## Áreas del portafolio
 
-| Área | Estado |
+| Área | Enfoque |
 |---|---|
-| [Ingeniería de software](01-software-engineering/README.md) | Documentado |
-| [Inteligencia artificial](02-artificial-intelligence/README.md) | Documentado |
-| [Automatización e integraciones](03-automation-and-integrations/README.md) | Documentado |
-| [Datos y Business Intelligence](04-data-and-business-intelligence/README.md) | Documentado |
-| [Desarrollo web](05-web-development/README.md) | Documentado |
-| [Marketing digital y MarTech](06-digital-marketing/README.md) | Documentado |
-| [Experiencia académica](07-academic-experience/README.md) | Trayectoria académica |
+| [Ingeniería de software](01-software-engineering/README.md) | Arquitectura, desarrollo, modernización y entrega. |
+| [Inteligencia artificial](02-artificial-intelligence/README.md) | IA aplicada, agentes y evaluación responsable. |
+| [Automatización e integraciones](03-automation-and-integrations/README.md) | APIs, orquestación y fiabilidad operativa. |
+| [Datos y Business Intelligence](04-data-and-business-intelligence/README.md) | Ingesta, transformación, validación e informes. |
+| [Desarrollo web](05-web-development/README.md) | Aplicaciones web, WordPress e interfaces históricas. |
+| [Marketing digital y MarTech](06-digital-marketing/README.md) | Instrumentación, automatización y medición. |
+| [Experiencia académica](07-academic-experience/README.md) | Docencia universitaria y evaluación académica. |
 
 ## Tecnologías
 

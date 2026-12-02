@@ -5,14 +5,14 @@ Goal: a recruiter-facing central repository that shows demonstrable work without
 | Phase | Deliverable | Status |
 |---|---|---|
 | 01 | Foundation, language navigation, rules and templates | Merged |
-| 02 | WordPress dashboard modernization case | Merged; language parity and final publication review pending |
+| 02 | WordPress dashboard modernization case | Merged; case narrative aligned in three languages on publication-polish branch; rights review remains pending |
 | 03 | Marketing BI case and synthetic-data demonstration | Merged privately; six revised captures; publication authorization and browser validation pending |
 | 04 | Authorized or anonymized web and measurement case | Merged privately; client authorization pending |
 | 05 | Responsible AI Radar case | Merged; architecture and evaluation design, implementation pending |
 | 06 | AI agent architecture and workflow case | Merged; historical evidence, stabilization pending; optional visual evidence |
 | 07 | Original portal design/development and WordPress evolution | Merged; original authorship confirmed; public homepage capture added for review; selective dry run evidenced; fresh visual validation and production release pending; monetization and dynamic rankings future scope |
 | 08 | Client website cases and historical gallery | Merged privately; four independent modernization cases, Kratos Training and Satc career trajectory (2006–2025), including three Portal Satc generations; final rights and privacy review pending |
-| 09 | Privacy, rights, history and publication review | Pending; remove resolved internal review notices from public-facing content, retain meaningful project limitations, separate internal governance records, and resolve restricted historical material before publication |
+| 09 | Privacy, rights, history and publication review | In review; recruiter-facing text polished, relative links and targeted credential patterns checked in 103 presentation documents; commercial-metric and third-party asset clearance, complete historical security review and visibility change remain pending |
 | 10 | LinkedIn, GitHub profile and CV integration | Pending |
 
 ## Definition of done for a case

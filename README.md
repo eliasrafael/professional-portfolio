@@ -42,15 +42,15 @@ My work connects software engineering, applied AI, process automation, data anal
 
 ## Areas of work
 
-| Area | Focus | Portfolio status |
-|---|---|---|
-| [Software engineering](01-software-engineering/README.md) | Software architecture, application development, modernization, testing and delivery. | Documented |
-| [Artificial intelligence](02-artificial-intelligence/README.md) | Applied AI, agent design, evaluation and responsible AI engineering. | Documented |
-| [Automation and integrations](03-automation-and-integrations/README.md) | API integration, workflow orchestration, process automation and operational reliability. | Documented |
-| [Data and business intelligence](04-data-and-business-intelligence/README.md) | Data ingestion, transformation, validation, reporting and dashboards. | Documented |
-| [Web development](05-web-development/README.md) | Web applications, WordPress, front-end development and historical website layouts. | Documented |
-| [Digital marketing and MarTech](06-digital-marketing/README.md) | Analytics instrumentation, CRM integration, marketing automation and campaign measurement. | Documented |
-| [Academic experience](07-academic-experience/README.md) | University teaching, technical knowledge sharing and academic evaluation. | Academic background |
+| Area | Focus |
+|---|---|
+| [Software engineering](01-software-engineering/README.md) | Software architecture, application development, modernization, testing and delivery. |
+| [Artificial intelligence](02-artificial-intelligence/README.md) | Applied AI, agent design, evaluation and responsible AI engineering. |
+| [Automation and integrations](03-automation-and-integrations/README.md) | API integration, workflow orchestration, process automation and operational reliability. |
+| [Data and business intelligence](04-data-and-business-intelligence/README.md) | Data ingestion, transformation, validation, reporting and dashboards. |
+| [Web development](05-web-development/README.md) | Web applications, WordPress, front-end development and historical website layouts. |
+| [Digital marketing and MarTech](06-digital-marketing/README.md) | Analytics instrumentation, CRM integration, marketing automation and campaign measurement. |
+| [Academic experience](07-academic-experience/README.md) | University teaching, technical knowledge sharing and academic evaluation. |
 
 ## Technologies
 
@@ -58,7 +58,7 @@ PHP · JavaScript · React.js · HTML · CSS · MySQL · PostgreSQL · Supabase 
 
 ## How to read this portfolio
 
-This repository is being assembled. The sections above describe areas of professional experience and candidate material; they do not represent completed public demonstrations. Approved case studies will explain my individual contributions, architecture, trade-offs, validation and actual project status.
+This portfolio documents my individual contributions, architecture, engineering trade-offs, validation and project status. Each case distinguishes implemented work from future plans.
 
 Historical layouts and screenshots are identified as archived work. Independent demonstrations use synthetic data. Source repositories, operational records and credentials are not distributed.
 

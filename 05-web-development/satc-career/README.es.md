@@ -2,7 +2,7 @@
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Portfolio](../../README.es.md)
 
-Durante mi empleo en Satc trabajé en la programación e implementación web de portales institucionales y sitios especializados. Esta retrospectiva muestra la evolución de las interfaces y la amplitud del desarrollo web a través de distintas generaciones de la presencia digital de la institución.
+Durante mi empleo en Satc entre 2006 y 2025 trabajé en la programación e implementación web de portales institucionales y sitios especializados. Esta retrospectiva muestra la evolución de las interfaces y la amplitud del desarrollo web a través de distintas generaciones de la presencia digital de la institución.
 
 Mi contribución fue la programación, implementación y mantenimiento durante mi empleo. No me atribuyo la autoría del diseño visual salvo confirmación individual. Ya no mantengo estos sitios. El portal institucional principal actual, según mi indicación, es UniSatc en unisatc.com.br. No me atribuyo cambios posteriores a mi salida ni verifico la disponibilidad actual de todos los sitios especializados.
 
@@ -45,7 +45,7 @@ Exploración de cursos, llamadas a matrícula, información institucional y noti
 - [Simpósio de Aplicações para Engenharia](engineering-symposium/README.es.md) — Sitio de evento académico con navegación, artículo fechado y organizadores y patrocinadores. El artículo muestra septiembre de 2023; no acredita una fecha de desarrollo.
 - [Cidade do Conhecimento](cidade-do-conhecimento/README.es.md) — Concurso arquitectónico y presentación institucional con calendario, documentos, jurado, preguntas frecuentes y visión del proyecto.
 - [Carvão+](carvao-mais/README.es.md) — Portal de información sectorial con contenido de transición energética, secciones institucionales, noticias y entidades asociadas.
-- [ABCM](abcm/README.es.md) — Interfaz institucional con misión, noticias, asociados, eventos y contacto. Los textos provisionales visibles identifican un registro de desarrollo; no se afirma publicación final.
+- [ABCS (antes ABCM)](abcm/README.es.md) — Interfaz institucional con misión, noticias, asociados, eventos y contacto. Los textos provisionales visibles identifican un registro de desarrollo; no se afirma publicación final.
 
 [Evidence provenance](provenance.md)
 

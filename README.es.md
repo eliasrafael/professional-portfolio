@@ -28,6 +28,8 @@ Mi trabajo conecta ingeniería de software, IA aplicada, automatización de proc
 
 [**O que fazer em Criciúma — desarrollo web original y evolución de WordPress**](05-web-development/o-que-fazer-em-criciuma/README.es.md) · Diseño y desarrollo originales, SEO técnico y publicación selectiva · Evolución continua.
 
+[**Proyectos web seleccionados**](05-web-development/website-projects/README.es.md) · Desarrollo web original, implementación HTML e integración de datos de vehículos.
+
 ## Áreas del portafolio
 
 | Área | Estado |

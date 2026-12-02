@@ -28,6 +28,8 @@ My work connects software engineering, applied AI, process automation, data anal
 
 [**O que fazer em Criciúma — original web development and WordPress evolution**](05-web-development/o-que-fazer-em-criciuma/README.md) · Original design and development, technical SEO and selective release · Ongoing product evolution.
 
+[**Selected web projects**](05-web-development/website-projects/README.md) · Original website development, HTML implementation and vehicle-data integration.
+
 ## Areas of work
 
 | Area | Focus | Portfolio status |

@@ -10,23 +10,23 @@ Editorial portal with featured stories, categorized news, search, popular articl
 
 I programmed and implemented this website during my employment at Satc. I no longer maintain it; the original visual design is not attributed to me.
 
-## Historical visual record — Portal Satc
+## 2010 — Portal Satc
 
 Formerly presented at `portalsatc.com`, according to my own historical records. The institutional portal today is [UniSatc](https://unisatc.com.br/). The former domain is a historical reference, not a claim that it remains active or redirects.
 
-The historical capture shows categorized news, search, education enrollment links, institutional radio and a weather-station information panel. The filename identifies the archive as 2010; the exact capture and publication dates are not independently established.
+The 2010 generation, identified by my professional records, shows categorized news, search, education enrollment links, institutional radio and a weather-station information panel.
 
 ![Portal Satc — portalsatc.com](screenshots/historical-portalsatc.webp)
 
-## Additional historical layout record
+## 2016 — Portal Satc
 
-This record shows a list-based news layout with editorial navigation, institutional radio, meteorological information, latest and most-read news, and a footer. I recall this layout as preceding the version identified in the archive as 2010. However, the visible article is dated 15 March 2016, and the footer also refers to 2016. The layout's development chronology is therefore based on my recollection; the exact date of creation, capture and launch is not established.
+The 2016 generation shows a list-based news layout with editorial navigation, institutional radio, meteorological information, latest and most-read news, and a footer. The visible article is dated 15 March 2016.
 
 ![Additional historical Portal Satc layout](screenshots/historical-layout-additional.webp)
 
-## Later visual record — UniSatc (2026)
+## Circa 2020 — UniSatc news portal
 
-Capture supplied in December 2026, after my employment ended. It documents the visual presentation at the time of the supplied capture, not exclusive authorship of the current content or layout.
+This generation dates to approximately 2020 and remains in use according to my account. The screenshot was supplied in December 2026, after my employment ended in 2025. My contribution concerns programming and implementation during my employment, not subsequent maintenance or changes. The approximate introduction date and continued use are based on my professional account, not independent launch or availability checks.
 
 ![Satc — Portal de notícias](screenshots/homepage.webp)
 

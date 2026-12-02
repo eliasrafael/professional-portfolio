@@ -28,7 +28,13 @@ My work connects software engineering, applied AI, process automation, data anal
 
 [**O que fazer em Criciúma — original web development and WordPress evolution**](05-web-development/o-que-fazer-em-criciuma/README.md) · Original design and development, technical SEO and selective release · Ongoing product evolution.
 
-[**Selected web projects**](05-web-development/website-projects/README.md) · Original website development, HTML implementation and vehicle-data integration.
+[**Descomplicando Visto — Original development and continuous evolution**](05-web-development/descomplicando-visto/README.md) · Original layout and full development; planned modernization.
+
+[**CCar Multimarcas — Original development and continuous evolution**](05-web-development/ccar-multimarcas/README.md) · Original design, development and JSON inventory integration; planned modernization.
+
+[**Educador de Cães — Original development and continuous evolution**](05-web-development/educador-de-caes/README.md) · Original layout and full development; planned modernization.
+
+[**Leste55 — Original development and continuous evolution**](05-web-development/leste55/README.md) · HTML implementation from supplied design and programming; planned modernization.
 
 ## Areas of work
 

@@ -1,8 +1,10 @@
-# Descomplicando Visto — Desarrollo de sitios web para clientes
+# Descomplicando Visto — Desarrollo original y evolución continua
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Proyectos web seleccionados](../website-projects/README.es.md)
 
 [Sitio web](https://descomplicandovisto.com.br/)
+
+**Este sitio contratado permanece bajo mi administración de alojamiento. La entrega original se distingue del próximo ciclo de modernización.**
 
 ## Alcance del proyecto
 
@@ -18,6 +20,18 @@ La herramienta de consulta web no pudo recuperar la URL pública indicada el 2 d
 
 La autoría y el alcance han sido confirmados por el desarrollador. El código original, las versiones tecnológicas, las fechas y los derechos de publicación del cliente no se han revisado de forma independiente. No se reproduce código fuente, credenciales ni datos de clientes.
 
-## Evolución futura
+## Hoja de ruta individual de modernización
 
-Evaluar la implementación actual y establecer una base reproducible de preproducción y control de versiones antes de proponer cambios. Entre las posibles mejoras figuran la calidad responsive, accesibilidad, SEO, seguridad, rendimiento y despliegue controlado. Son propuestas futuras, no mejoras ya realizadas.
+1. Inventario de solo lectura del código, CMS, dependencias, integraciones y alojamiento; documentar la situación inicial y los riesgos.
+2. Crear un repositorio privado separado del código cuando esté disponible y autorizado, excluir secretos, medios y volcados de base de datos, y establecer preproducción aislada con copia y recuperación verificadas.
+3. Evaluar compatibilidad con Rafinha Digital Dashboard Next; instalarlo y configurarlo solo si se confirman WordPress, derechos y pruebas de preproducción.
+4. Auditar SEO técnico (metadatos, canónicas, sitemap, robots, datos estructurados, enlaces y textos alternativos), accesibilidad, diseño responsive, rendimiento y seguridad.
+5. Implementar cambios acotados en ramas, validar en preproducción, revisar y autorizar un despliegue selectivo en producción.
+6. Documentar evidencias reales antes/después, validaciones y contribuciones individuales; añadir capturas originales autorizadas.
+
+Revisar arquitectura de contenidos, formularios y contactos cuando existan, e identidad de marca y metadatos.
+
+Todas las etapas son futuras, no realizadas. No se afirma instalación del plugin, auditoría SEO ni cambios productivos de este ciclo.
+
+[Hoja de ruta individual](modernization-roadmap.md) · [Caso Rafinha Digital Dashboard](../../01-software-engineering/wordpress-dashboard/README.es.md)
+

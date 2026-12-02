@@ -28,7 +28,13 @@ Minha atuação conecta engenharia de software, IA aplicada, automação de proc
 
 [**O que fazer em Criciúma — desenvolvimento web original e evolução WordPress**](05-web-development/o-que-fazer-em-criciuma/README.pt-BR.md) · Criação do layout e programação original, SEO técnico e publicação seletiva · Evolução contínua.
 
-[**Projetos web selecionados**](05-web-development/website-projects/README.pt-BR.md) · Desenvolvimento web original, implementação HTML e integração de dados de veículos.
+[**Descomplicando Visto — Desenvolvimento original e evolução contínua**](05-web-development/descomplicando-visto/README.pt-BR.md) · Layout original e desenvolvimento completo; modernização planejada.
+
+[**CCar Multimarcas — Desenvolvimento original e evolução contínua**](05-web-development/ccar-multimarcas/README.pt-BR.md) · Layout, desenvolvimento e integração JSON de estoque; modernização planejada.
+
+[**Educador de Cães — Desenvolvimento original e evolução contínua**](05-web-development/educador-de-caes/README.pt-BR.md) · Layout original e desenvolvimento completo; modernização planejada.
+
+[**Leste55 — Desenvolvimento original e evolução contínua**](05-web-development/leste55/README.pt-BR.md) · Implementação HTML de layout fornecido e programação; modernização planejada.
 
 ## Áreas do portfólio
 

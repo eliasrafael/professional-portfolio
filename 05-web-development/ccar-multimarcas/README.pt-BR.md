@@ -1,8 +1,10 @@
-# CCar Multimarcas — Desenvolvimento de sites para clientes
+# CCar Multimarcas — Desenvolvimento original e evolução contínua
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Projetos web selecionados](../website-projects/README.pt-BR.md)
 
 [Site](https://ccarmulti.com.br/)
+
+**Este site contratado permanece sob minha administração de hospedagem. A entrega original é distinta do próximo ciclo de modernização.**
 
 ## Escopo do projeto
 
@@ -18,8 +20,20 @@ A página pública foi recuperada de um rastreamento em cache na revisão de 2 d
 
 A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias, datas e direitos de publicação dos clientes ainda não foram revisados independentemente. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
 
-## Evolução futura
+## Roadmap individual de modernização
 
-Avaliar a implementação atual e estabelecer uma base reproduzível de homologação e versionamento antes de propor mudanças. Entre as possíveis melhorias estão responsividade, acessibilidade, SEO, segurança, desempenho e publicação controlada. São propostas futuras, não melhorias já realizadas.
+1. Inventário somente leitura do código, CMS, dependências, integrações e hospedagem; documentar baseline e riscos.
+2. Criar repositório privado de código separado quando disponível e autorizado, excluir segredos, mídia e dumps de banco, e estabelecer homologação isolada com backup e recuperação verificados.
+3. Avaliar compatibilidade com Rafinha Digital Dashboard Next; instalar e configurar somente após confirmar WordPress, direitos e validações de homologação.
+4. Auditar SEO técnico (metadados, canônicas, sitemap, robots, schema, links e alt de imagens), acessibilidade, responsividade, desempenho e segurança.
+5. Implementar melhorias delimitadas em branches, validar em homologação, revisar e autorizar publicação seletiva em produção.
+6. Documentar evidências reais de antes/depois, validações e contribuições individuais; acrescentar capturas originais autorizadas.
+
+Preservar a integração de estoque. Inspecionar schema JSON real, atualização e falhas; testar mapeamento, duplicidades, campos ausentes, estoque desatualizado e fallback com fixtures sintéticas antes de alterar o feed.
+
+Todas as etapas são futuras, não realizadas. Não são afirmadas instalação do plugin, auditoria SEO ou alterações produtivas deste ciclo.
+
+[Roadmap individual](modernization-roadmap.md) · [Case Rafinha Digital Dashboard](../../01-software-engineering/wordpress-dashboard/README.pt-BR.md)
 
 [JSON integration architecture](architecture.md)
+

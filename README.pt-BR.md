@@ -20,6 +20,8 @@ Minha atuação conecta engenharia de software, IA aplicada, automação de proc
 
 [**Marketing BI — análise de mídia paga e orgânica**](04-data-and-business-intelligence/marketing-bi/README.pt-BR.md) · Case histórico e demo sintética · Aprovado em privado; publicação pendente.
 
+[**Summit Executive Transportation — aquisição confiável e mensuração**](05-web-development/summit-executive-transportation/README.pt-BR.md) · Rascunho privado.
+
 ## Áreas do portfólio
 
 | Área | Situação |
@@ -28,8 +30,8 @@ Minha atuação conecta engenharia de software, IA aplicada, automação de proc
 | [Inteligência artificial](02-artificial-intelligence/README.md) | Pendente de revisão |
 | [Automação e integrações](03-automation-and-integrations/README.md) | Pendente de revisão |
 | [Dados e Business Intelligence](04-data-and-business-intelligence/README.md) | Case em revisão |
-| [Desenvolvimento web](05-web-development/README.md) | Pendente de revisão |
-| [Marketing digital e MarTech](06-digital-marketing/README.md) | Pendente de revisão |
+| [Desenvolvimento web](05-web-development/README.md) | Case em revisão |
+| [Marketing digital e MarTech](06-digital-marketing/README.md) | Case em revisão |
 | [Experiência acadêmica](07-academic-experience/README.md) | Pendente de revisão |
 
 ## Tecnologias

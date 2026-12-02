@@ -2,8 +2,6 @@
 
 Web applications, WordPress, front-end development and historical website layouts.
 
-**Status:** pending review. No case studies or demonstrations are published in this section yet.
-
-Candidate scope: Historical website gallery and authorized web development cases.
+- [Summit Executive Transportation — reliable lead acquisition and measurement](summit-executive-transportation/README.md) — private draft, pending owner review and client publication permission.
 
 [Return to portfolio](../README.md)

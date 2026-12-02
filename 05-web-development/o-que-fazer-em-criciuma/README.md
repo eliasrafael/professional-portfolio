@@ -8,6 +8,12 @@
 
 An original local tourism and gastronomy portal that I designed and programmed, featuring attractions, restaurant rankings and destination information. This case covers the original creation and subsequent AI-assisted modernization, technical SEO and controlled release preparation.
 
+## Project preview
+
+![O que fazer em Criciúma — full homepage](screenshots/homepage.webp)
+
+Public homepage capture supplied on 2 December 2026, showing the visual structure, tourist destinations, map and gastronomy rankings. This is the existing site, not evidence that the staging modernization has been released.
+
 ## Business problem
 
 A legacy site contains project-owned code, third-party components, database-backed Elementor layouts, media and live visitor records. Simply copying the staging database over production would risk losing operational data and carrying environment-specific configuration into the public site.

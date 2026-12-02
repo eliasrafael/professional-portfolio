@@ -8,6 +8,12 @@
 
 Portal original de turismo y gastronomía local que diseñé y programé, con lugares de interés, clasificaciones de restaurantes e información del destino. El caso abarca la creación original y la posterior modernización asistida por IA, el SEO técnico y la preparación de una publicación controlada.
 
+## Vista previa del proyecto
+
+![O que fazer em Criciúma — página de inicio completa](screenshots/homepage.webp)
+
+Captura de la página de inicio pública proporcionada el 2 de diciembre de 2026, con la estructura visual, destinos turísticos, mapa y clasificaciones gastronómicas. Muestra el sitio existente, no demuestra la publicación de la modernización preparada en preproducción.
+
 ## Problema de negocio
 
 Un sitio heredado contiene código propio, componentes de terceros, diseños Elementor almacenados en la base de datos, medios y registros de visitantes. Copiar toda la base de preproducción sobre producción podría perder datos operativos e introducir configuraciones específicas del entorno.

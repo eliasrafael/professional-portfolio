@@ -8,6 +8,12 @@
 
 Portal próprio de turismo e gastronomia local que concebi, desenvolvi e programei, com pontos turísticos, rankings de restaurantes e informações sobre o destino. O case abrange a criação original e a posterior modernização assistida por IA, melhorias de SEO técnico e preparação de publicação controlada.
 
+## Preview do projeto
+
+![O que fazer em Criciúma — página inicial completa](screenshots/homepage.webp)
+
+Captura da página inicial pública fornecida em 2 de dezembro de 2026, mostrando a estrutura visual, destinos turísticos, mapa e rankings gastronômicos. Representa o site existente, não comprova a publicação da modernização preparada em homologação.
+
 ## Problema de negócio
 
 Um site legado contém código próprio, componentes de terceiros, layouts Elementor armazenados no banco, mídia e registros de visitantes. Copiar todo o banco de homologação sobre a produção poderia causar perda de dados operacionais e introduzir configurações específicas do ambiente.

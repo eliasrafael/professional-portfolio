@@ -34,10 +34,18 @@ A documentação histórica registra um envio real autorizado com confirmação 
 
 ## Limitações e publicação
 
-Não são afirmados CPL, ROAS, receita, aumento de leads, posicionamento SEO ou resultado de chamadas elegíveis. A configuração atual de consentimento no GTM, a aprovação jurídica da política de novembro e a atribuição real não foram verificadas independentemente. Código original, IDs de contas, endpoint do formulário, identificadores de rastreamento, registros de clientes e documentação operacional privada estão excluídos. Capturas aguardam seleção e autorização do cliente; a publicação permanece bloqueada até revisão de direitos e privacidade.
+Não são afirmados CPL, ROAS, receita, aumento de leads, posicionamento SEO ou resultado de chamadas elegíveis. A configuração atual de consentimento no GTM, a aprovação jurídica da política de novembro e a atribuição real não foram verificadas independentemente. Código original, IDs de contas, endpoint do formulário, identificadores de rastreamento, registros de clientes e documentação operacional privada estão excluídos. Duas capturas selecionadas pelo proprietário foram incluídas para revisão privada: a página inicial pública original e uma prévia do Tag Manager com identificadores de mensuração ocultados. A página inicial preserva os contatos comerciais, depoimentos e retrato exibidos publicamente no site; os direitos de publicação e a revisão de privacidade permanecem pendentes. A publicação continua bloqueada até autorização do cliente e revisão final.
 
 ## Stack
 
 HTML · CSS · JavaScript · Git/GitHub · GitHub Actions · Cloudflare Workers Static Assets · Formspree · GTM · GA4 · Google Ads · technical SEO
 
-[Architecture](architecture.md) · [Validation](validation.md) · [Visual evidence plan](screenshots/README.md)
+[Architecture](architecture.md) · [Validation](validation.md) · [Evidências visuais](screenshots/README.pt-BR.md)
+
+## Evidências visuais
+
+[Site — página inicial desktop](screenshots/README.pt-BR.md)
+
+[![Google Tag Manager — prévia](screenshots/tag-manager-preview.png)](screenshots/README.pt-BR.md)
+
+A captura mostra tags Google detectadas, tags de inicialização/consentimento disparadas e tags relacionadas a conversões que não dispararam no evento exibido. Ilustra a configuração e o estado da prévia, não a entrega bem-sucedida de conversões nem conformidade jurídica.

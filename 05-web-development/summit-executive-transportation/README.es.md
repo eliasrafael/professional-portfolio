@@ -34,10 +34,18 @@ La documentación histórica registra un envío real autorizado con confirmació
 
 ## Limitaciones y publicación
 
-No se afirman CPL, ROAS, ingresos, incremento de leads, posicionamiento SEO ni resultados de llamadas elegibles. La configuración actual de consentimiento en GTM, la aprobación legal de la política de noviembre y la atribución real no se verificaron de forma independiente. Se excluyen código original, identificadores de cuentas, endpoint del formulario, identificadores de seguimiento, registros de clientes y documentación operativa privada. Las capturas esperan selección y autorización del cliente; la publicación permanece bloqueada hasta revisar derechos y privacidad.
+No se afirman CPL, ROAS, ingresos, incremento de leads, posicionamiento SEO ni resultados de llamadas elegibles. La configuración actual de consentimiento en GTM, la aprobación legal de la política de noviembre y la atribución real no se verificaron de forma independiente. Se excluyen código original, identificadores de cuentas, endpoint del formulario, identificadores de seguimiento, registros de clientes y documentación operativa privada. Se incluyen dos capturas seleccionadas por el propietario para revisión privada: la portada pública original y una vista previa de Tag Manager con identificadores de medición ocultos. La portada conserva los contactos comerciales, testimonios y retrato publicados en el sitio; quedan pendientes los derechos de publicación y la revisión de privacidad. La publicación permanece bloqueada hasta la autorización del cliente y la revisión final.
 
 ## Stack
 
 HTML · CSS · JavaScript · Git/GitHub · GitHub Actions · Cloudflare Workers Static Assets · Formspree · GTM · GA4 · Google Ads · technical SEO
 
-[Architecture](architecture.md) · [Validation](validation.md) · [Visual evidence plan](screenshots/README.md)
+[Architecture](architecture.md) · [Validation](validation.md) · [Evidencias visuales](screenshots/README.es.md)
+
+## Evidencias visuales
+
+[Sitio web — portada de escritorio](screenshots/README.es.md)
+
+[![Google Tag Manager — vista previa](screenshots/tag-manager-preview.png)](screenshots/README.es.md)
+
+La captura muestra etiquetas detectadas, etiquetas de inicialización/consentimiento activadas y etiquetas de conversión no activadas en el evento mostrado. Ilustra la configuración y el estado de la vista previa, no la entrega correcta de conversiones ni el cumplimiento legal.

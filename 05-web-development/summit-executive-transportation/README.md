@@ -34,10 +34,18 @@ Historical project documentation records a real authorized form submission with 
 
 ## Limitations and publication
 
-No CPL, ROAS, revenue, incremental leads, SEO ranking or eligible-call result is asserted. Current consent configuration in GTM, legal approval of the November policy and live campaign attribution were not independently verified. Original code, account IDs, form endpoint, tracking identifiers, customer records and private operational documentation are excluded. Screenshots are pending selection and client authorization; public visibility remains blocked until rights and privacy are reviewed.
+No CPL, ROAS, revenue, incremental leads, SEO ranking or eligible-call result is asserted. Current consent configuration in GTM, legal approval of the November policy and live campaign attribution were not independently verified. Original code, account IDs, form endpoint, tracking identifiers, customer records and private operational documentation are excluded. Two owner-selected screenshots are included for private review: the original public homepage capture and a Tag Manager preview with measurement identifiers masked. The homepage retains publicly displayed business contacts, testimonials and the chauffeur portrait; publication rights and privacy review remain pending. Public visibility remains blocked until client authorization and the final review.
 
 ## Stack
 
 HTML · CSS · JavaScript · Git/GitHub · GitHub Actions · Cloudflare Workers Static Assets · Formspree · GTM · GA4 · Google Ads · technical SEO
 
-[Architecture](architecture.md) · [Validation](validation.md) · [Visual evidence plan](screenshots/README.md)
+[Architecture](architecture.md) · [Validation](validation.md) · [Visual evidence](screenshots/README.md)
+
+## Visual evidence
+
+[Website — desktop homepage](screenshots/README.md)
+
+[![Google Tag Manager — preview](screenshots/tag-manager-preview.png)](screenshots/README.md)
+
+The capture shows detected Google tags, fired initialization/consent tags and conversion-related tags that did not fire in the displayed event. It illustrates the configuration and observed preview state, not successful conversion delivery or legal compliance.

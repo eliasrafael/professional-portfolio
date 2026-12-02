@@ -7,7 +7,7 @@ Goal: a recruiter-facing central repository that shows demonstrable work without
 | 01 | Foundation, language navigation, rules and templates | Merged |
 | 02 | WordPress dashboard modernization case | Merged; language parity and final publication review pending |
 | 03 | Marketing BI case and synthetic-data demonstration | Merged privately; six revised captures; publication authorization and browser validation pending |
-| 04 | Authorized or anonymized web and measurement case | Summit case in review; visual evidence and client authorization pending |
+| 04 | Authorized or anonymized web and measurement case | Summit case in review; two original captures included; client authorization pending |
 | 05 | Responsible AI Radar case | Pending |
 | 06 | AI agent architecture and workflow case | Pending |
 | 07 | WordPress modernization and staging case | Pending |

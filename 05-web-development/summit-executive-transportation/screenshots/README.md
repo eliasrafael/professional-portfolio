@@ -1,15 +1,19 @@
-# Visual evidence — pending
+# Visual evidence
 
-[English](../README.md) · [Español](../README.es.md) · [Português](../README.pt-BR.md)
+[English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Case](../README.md)
 
-Suggested captures for owner/client review:
+Original user-supplied captures. The homepage is preserved unchanged; the Tag Manager capture has only identifiers and the domain/container name masked directly on the original pixels. No generated reconstruction is used. The screenshots are historical illustrations, not a new production test; their exact capture time is not independently verified.
 
-| Capture | Purpose |
-|---|---|
-| Desktop landing page | Responsive web design and reservation flow |
-| Mobile landing page | Navigation and layout adaptation |
-| Consent choices | Optional measurement controls, without claiming legal certification |
-| Reservation confirmation in a safe test environment | Feedback and reliable event boundary; no real passenger data |
-| Measurement event debug view (sanitized, optional) | Demonstrate event routing without tracking IDs or personal fields |
+## Website — desktop homepage
 
-Do not submit a real reservation just to obtain a screenshot. Do not copy client imagery, logos, portraits or tracking screens into the portfolio until authorized. Mask any personal or operational identifiers and check metadata before adding files. The client name is a private working title; public use of the name and site link also requires approval.
+Full-page view of the existing site, reservation form, services and measurement preferences. This demonstrates the interface, not authorship of the original layout.
+
+![Website — desktop homepage](summit-homepage.webp)
+
+## Google Tag Manager — preview
+
+The capture shows detected Google tags, fired initialization/consent tags and conversion-related tags that did not fire in the displayed event. It illustrates the configuration and observed preview state, not successful conversion delivery or legal compliance.
+
+![Google Tag Manager — preview](tag-manager-preview.png)
+
+Private review only. The site screenshot contains the publicly displayed brand, business contacts, testimonials and portrait. Client permission and publication/privacy review are required before public visibility.

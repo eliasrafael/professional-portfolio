@@ -18,13 +18,13 @@ El cliente entregó el diseño como imagen. Lo convertí en HTML y programé el 
 
 La herramienta de consulta web no pudo recuperar la URL pública indicada el 2 de diciembre de 2026. Esto no demuestra que el sitio esté fuera de servicio. No se afirma una prueba actual de ejecución ni de apariencia.
 
-La autoría y el alcance han sido confirmados por el desarrollador. El código original, las versiones tecnológicas, las fechas y los derechos de publicación del cliente no se han revisado de forma independiente. No se reproduce código fuente, credenciales ni datos de clientes.
+La autoría y el alcance han sido confirmados por el desarrollador. El código original, las versiones tecnológicas y las fechas exactas quedan fuera del alcance documentado. No se reproduce código fuente, credenciales ni datos de clientes.
 
 ## Evidencia visual — sitio original
 
 ![Leste55 — Captura de página completa](screenshots/homepage.webp)
 
-*Captura completa proporcionada el 2 de diciembre de 2026, convertida a WebP. Revisión privada; derechos y privacidad pendientes antes de publicar.*
+*Captura completa proporcionada el 2 de diciembre de 2026, convertida a WebP.*
 
 La captura completa muestra cabecera, presentación de la agencia, secciones alternas de servicios, blog y formulario de contacto. El diseño visual original fue proporcionado; mi aportación es la implementación web. La entrada de ejemplo del blog y el formulario visibles no prueban contenido editorial terminado ni envíos funcionales.
 

@@ -18,13 +18,13 @@ Fui contratado para criar o layout e desenvolver o site integralmente, da concep
 
 A ferramenta de consulta web não conseguiu recuperar a URL pública informada em 2 de dezembro de 2026. Isso não comprova que o site esteja fora do ar. Não são afirmados testes atuais de execução ou aparência.
 
-A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias, datas e direitos de publicação dos clientes ainda não foram revisados independentemente. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
+A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias e datas exatas estão fora do escopo documentado. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
 
 ## Evidência visual — site original
 
 ![Descomplicando Visto — Captura da página completa](screenshots/homepage.webp)
 
-*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP. Revisão privada; direitos e privacidade devem ser validados antes da publicação.*
+*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP.*
 
 A captura completa apresenta hero com paisagem urbana, apresentação da empresa, cards de diferenciais e serviços, depoimentos, perguntas frequentes, chamadas para ação e rodapé de contato. Documenta a estrutura visual; envios, comportamento do accordion e desempenho de conversão não foram testados.
 

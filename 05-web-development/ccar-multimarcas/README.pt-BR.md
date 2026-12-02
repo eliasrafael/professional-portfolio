@@ -18,13 +18,13 @@ Criei o layout e desenvolvi o site completo, incluindo o consumo dos dados de ve
 
 A página pública foi recuperada de um rastreamento em cache na revisão de 2 de dezembro de 2026. Isso sustenta a apresentação visível do estoque, não a precisão atual dos veículos, a frequência de sincronização, os detalhes internos da integração ou a disponibilidade.
 
-A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias, datas e direitos de publicação dos clientes ainda não foram revisados independentemente. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
+A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias e datas exatas estão fora do escopo documentado. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
 
 ## Evidência visual — site original
 
 ![CCar Multimarcas — Captura da página completa](screenshots/homepage.webp)
 
-*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP. Revisão privada; direitos e privacidade devem ser validados antes da publicação.*
+*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP.*
 
 A captura completa apresenta cards de veículos em destaque com fotos, modelo, ano, cor, preço e links de detalhes, navegação por marca, contato e mapa. Os veículos e preços históricos não são ofertas atuais; a imagem não comprova atualização do estoque nem funcionamento dos links.
 

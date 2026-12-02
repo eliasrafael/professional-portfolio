@@ -16,8 +16,8 @@ Diseñé y desarrollé el sitio original, incluyendo su diseño visual y program
 
 ![Kratos Training — Captura de página completa](screenshots/homepage.webp)
 
-*Captura completa proporcionada el 2 de diciembre de 2026, convertida a WebP. Revisión privada; derechos y privacidad pendientes antes de publicar.*
+*Captura completa proporcionada el 2 de diciembre de 2026, convertida a WebP.*
 
-La captura completa proporcionada documenta el sitio conservado. Las fotografías originales, retratos del equipo y materiales de terceros requieren revisión de derechos y privacidad antes de reutilizarse públicamente. No se realizaron nuevas pruebas de ejecución ni funcionalidad.
+La captura completa proporcionada documenta el sitio conservado. No se realizaron nuevas pruebas de ejecución ni funcionalidad.
 
-Es una entrega archivada, no una modernización programada. Mantener privada la dirección temporal; no implica reactivación ni rediseño.
+Es una entrega archivada, no una modernización programada. No implica reactivación ni rediseño.

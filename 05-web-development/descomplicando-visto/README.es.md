@@ -18,13 +18,13 @@ Fui contratado para diseñar y desarrollar el sitio completo, desde el diseño v
 
 La herramienta de consulta web no pudo recuperar la URL pública indicada el 2 de diciembre de 2026. Esto no demuestra que el sitio esté fuera de servicio. No se afirma una prueba actual de ejecución ni de apariencia.
 
-La autoría y el alcance han sido confirmados por el desarrollador. El código original, las versiones tecnológicas, las fechas y los derechos de publicación del cliente no se han revisado de forma independiente. No se reproduce código fuente, credenciales ni datos de clientes.
+La autoría y el alcance han sido confirmados por el desarrollador. El código original, las versiones tecnológicas y las fechas exactas quedan fuera del alcance documentado. No se reproduce código fuente, credenciales ni datos de clientes.
 
 ## Evidencia visual — sitio original
 
 ![Descomplicando Visto — Captura de página completa](screenshots/homepage.webp)
 
-*Captura completa proporcionada el 2 de diciembre de 2026, convertida a WebP. Revisión privada; derechos y privacidad pendientes antes de publicar.*
+*Captura completa proporcionada el 2 de diciembre de 2026, convertida a WebP.*
 
 La captura completa muestra una cabecera con paisaje urbano, presentación de la empresa, tarjetas de ventajas y servicios, testimonios, preguntas frecuentes, llamadas a la acción y pie de contacto. Documenta la estructura visual; no se probaron envíos, acordeones ni rendimiento de conversión.
 

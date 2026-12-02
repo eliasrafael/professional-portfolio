@@ -18,13 +18,13 @@ Criei o layout visual original e realizei a programação e entrega completa do 
 
 A ferramenta de consulta web não conseguiu recuperar a URL pública informada em 2 de dezembro de 2026. Isso não comprova que o site esteja fora do ar. Não são afirmados testes atuais de execução ou aparência.
 
-A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias, datas e direitos de publicação dos clientes ainda não foram revisados independentemente. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
+A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias e datas exatas estão fora do escopo documentado. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
 
 ## Evidência visual — site original
 
 ![Educador de Cães — Captura da página completa](screenshots/homepage.webp)
 
-*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP. Revisão privada; direitos e privacidade devem ser validados antes da publicação.*
+*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP.*
 
 A captura completa apresenta hero colorido, logotipos de parceiros, cards de serviços, galerias de fotos de pets, seção de transporte, descrição dos serviços, apresentação da equipe e contato. É evidência visual da entrega original, não prova de funcionalidade atual.
 

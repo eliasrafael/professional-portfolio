@@ -18,13 +18,13 @@ Recebi o layout pronto em imagem, converti-o em HTML e programei o site até a e
 
 A ferramenta de consulta web não conseguiu recuperar a URL pública informada em 2 de dezembro de 2026. Isso não comprova que o site esteja fora do ar. Não são afirmados testes atuais de execução ou aparência.
 
-A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias, datas e direitos de publicação dos clientes ainda não foram revisados independentemente. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
+A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias e datas exatas estão fora do escopo documentado. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
 
 ## Evidência visual — site original
 
 ![Leste55 — Captura da página completa](screenshots/homepage.webp)
 
-*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP. Revisão privada; direitos e privacidade devem ser validados antes da publicação.*
+*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP.*
 
 A captura completa apresenta hero, apresentação da agência, seções alternadas de serviços, área de blog e formulário de contato. O layout visual original foi fornecido; minha contribuição foi sua implementação web. O post de exemplo do blog e o formulário visíveis não comprovam conteúdo editorial finalizado nem envios funcionais.
 

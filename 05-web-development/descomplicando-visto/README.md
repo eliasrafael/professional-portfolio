@@ -20,6 +20,12 @@ The supplied public URL could not be retrieved by the web reader on 2 December 2
 
 Authorship and project scope are confirmed by the developer. Original source code, technology versions, project dates and client publication rights have not been independently reviewed. No source code, credentials or customer records are reproduced.
 
+## Visual evidence — original website
+
+The full-page capture shows a cityscape hero, an overview of the business, differentiator and service cards, testimonials, FAQ, calls to action and contact footer. These sections document the visual structure; form submissions, accordion behavior and conversion performance were not tested.
+
+Original full-page screenshot supplied by the developer on 2 December 2026. Image attachment pending; no fabricated screenshots. Publication rights and privacy review remain necessary.
+
 ## Individual modernization roadmap
 
 1. Read-only inventory of the current code, CMS, dependencies, integrations and hosting; document baseline and risks.

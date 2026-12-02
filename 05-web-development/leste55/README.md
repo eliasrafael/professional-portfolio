@@ -20,6 +20,12 @@ The supplied public URL could not be retrieved by the web reader on 2 December 2
 
 Authorship and project scope are confirmed by the developer. Original source code, technology versions, project dates and client publication rights have not been independently reviewed. No source code, credentials or customer records are reproduced.
 
+## Visual evidence — original website
+
+The full-page capture shows a hero, agency overview, alternating service sections, a blog area and a contact form. The original visual design was supplied; my contribution is its web implementation. The visible example blog post and form are not evidence of completed editorial content or functional submission.
+
+Original full-page screenshot supplied by the developer on 2 December 2026. Image attachment pending; no fabricated screenshots. Publication rights and privacy review remain necessary.
+
 ## Individual modernization roadmap
 
 1. Read-only inventory of the current code, CMS, dependencies, integrations and hosting; document baseline and risks.

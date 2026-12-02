@@ -20,6 +20,12 @@ A página pública foi recuperada de um rastreamento em cache na revisão de 2 d
 
 A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias, datas e direitos de publicação dos clientes ainda não foram revisados independentemente. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
 
+## Evidência visual — site original
+
+A captura completa apresenta cards de veículos em destaque com fotos, modelo, ano, cor, preço e links de detalhes, navegação por marca, contato e mapa. Os veículos e preços históricos não são ofertas atuais; a imagem não comprova atualização do estoque nem funcionamento dos links.
+
+Captura original de página completa fornecida pelo desenvolvedor em 2 de dezembro de 2026. Imagem pendente de anexação; sem capturas fabricadas. Revisão de direitos e privacidade ainda necessária.
+
 ## Roadmap individual de modernização
 
 1. Inventário somente leitura do código, CMS, dependências, integrações e hospedagem; documentar baseline e riscos.

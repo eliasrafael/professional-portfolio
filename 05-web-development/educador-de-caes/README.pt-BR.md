@@ -20,6 +20,12 @@ A ferramenta de consulta web não conseguiu recuperar a URL pública informada e
 
 A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, versões das tecnologias, datas e direitos de publicação dos clientes ainda não foram revisados independentemente. Não são reproduzidos código-fonte, credenciais ou dados de clientes.
 
+## Evidência visual — site original
+
+A captura completa apresenta hero colorido, logotipos de parceiros, cards de serviços, galerias de fotos de pets, seção de transporte, descrição dos serviços, apresentação da equipe e contato. É evidência visual da entrega original, não prova de funcionalidade atual.
+
+Captura original de página completa fornecida pelo desenvolvedor em 2 de dezembro de 2026. Imagem pendente de anexação; sem capturas fabricadas. Revisão de direitos e privacidade ainda necessária.
+
 ## Roadmap individual de modernização
 
 1. Inventário somente leitura do código, CMS, dependências, integrações e hospedagem; documentar baseline e riscos.

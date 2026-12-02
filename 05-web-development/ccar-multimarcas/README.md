@@ -20,6 +20,12 @@ The public homepage was retrieved from a cached crawl during the 2 December 2026
 
 Authorship and project scope are confirmed by the developer. Original source code, technology versions, project dates and client publication rights have not been independently reviewed. No source code, credentials or customer records are reproduced.
 
+## Visual evidence — original website
+
+The full-page capture shows featured vehicle cards with photos, model, year, color, price and detail links, brand navigation, contact information and a map. Historical vehicle listings and prices are not current offers; the image does not verify feed freshness or detail-link behavior.
+
+Original full-page screenshot supplied by the developer on 2 December 2026. Image attachment pending; no fabricated screenshots. Publication rights and privacy review remain necessary.
+
 ## Individual modernization roadmap
 
 1. Read-only inventory of the current code, CMS, dependencies, integrations and hosting; document baseline and risks.

@@ -20,6 +20,12 @@ La herramienta de consulta web no pudo recuperar la URL pública indicada el 2 d
 
 La autoría y el alcance han sido confirmados por el desarrollador. El código original, las versiones tecnológicas, las fechas y los derechos de publicación del cliente no se han revisado de forma independiente. No se reproduce código fuente, credenciales ni datos de clientes.
 
+## Evidencia visual — sitio original
+
+La captura completa muestra cabecera, presentación de la agencia, secciones alternas de servicios, blog y formulario de contacto. El diseño visual original fue proporcionado; mi aportación es la implementación web. La entrada de ejemplo del blog y el formulario visibles no prueban contenido editorial terminado ni envíos funcionales.
+
+Captura original completa proporcionada por el desarrollador el 2 de diciembre de 2026. Imagen pendiente de adjuntar; sin capturas fabricadas. Pendiente revisión de derechos y privacidad.
+
 ## Hoja de ruta individual de modernización
 
 1. Inventario de solo lectura del código, CMS, dependencias, integraciones y alojamiento; documentar la situación inicial y los riesgos.

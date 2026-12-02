@@ -10,7 +10,7 @@ Goal: a recruiter-facing central repository that shows demonstrable work without
 | 04 | Authorized or anonymized web and measurement case | Merged privately; client authorization pending |
 | 05 | Responsible AI Radar case | Merged; architecture and evaluation design, implementation pending |
 | 06 | AI agent architecture and workflow case | Merged; historical evidence, stabilization pending; optional visual evidence |
-| 07 | WordPress modernization and staging case | In review; selective dry run evidenced; fresh visual validation and production release pending |
+| 07 | Original portal design/development and WordPress evolution | In review; original authorship confirmed by owner; selective dry run evidenced; fresh visual validation and production release pending; monetization and dynamic rankings future scope |
 | 08 | Historical website gallery | Pending |
 | 09 | Privacy, rights, history and publication review | Pending; remove resolved internal review notices from public-facing content, retain meaningful project limitations, separate internal governance records, and resolve restricted historical material before publication |
 | 10 | LinkedIn, GitHub profile and CV integration | Pending |

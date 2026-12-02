@@ -1,12 +1,12 @@
-# O que fazer em Criciúma — modernização WordPress e publicação controlada
+# O que fazer em Criciúma — desenvolvimento web original e evolução WordPress
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Portfolio](../../README.md)
 
-**Portal turístico existente; modernização preparada em homologação, publicação pendente.**
+**Portal original criado, diagramado e programado por mim; modernização posterior assistida por IA preparada em homologação, publicação pendente.**
 
 ## Visão geral
 
-Portal local de turismo e gastronomia com pontos turísticos, rankings de restaurantes e informações sobre o destino. O case destaca a modernização de uma instalação WordPress existente, melhorias de conteúdo e SEO técnico e preparação de uma publicação controlada sem substituir os dados operacionais de produção.
+Portal próprio de turismo e gastronomia local que concebi, desenvolvi e programei, com pontos turísticos, rankings de restaurantes e informações sobre o destino. O case abrange a criação original e a posterior modernização assistida por IA, melhorias de SEO técnico e preparação de publicação controlada.
 
 ## Problema de negócio
 
@@ -14,7 +14,7 @@ Um site legado contém código próprio, componentes de terceiros, layouts Eleme
 
 ## Minha atuação
 
-Conduzo a modernização, investigação técnica, melhorias de SEO, planejamento de publicação e revisão, com engenharia assistida por IA e aprovação explícita para mudanças em produção.
+Criei o site original integralmente, incluindo o layout e a programação, antes de incorporar o desenvolvimento assistido por IA. Posteriormente, passei a utilizar IA para finalizar melhorias, investigar problemas técnicos, aprimorar o SEO e planejar a publicação controlada. Mantenho a responsabilidade pelas decisões técnicas, revisão e aprovação de mudanças em produção.
 
 ## Implementação
 
@@ -31,5 +31,14 @@ Em 18 de novembro de 2026, o GitHub registra auditorias de pré-publicação som
 ## Resultados e próximo marco
 
 O resultado demonstrado é a modernização versionada e um mecanismo seletivo de publicação com proteções documentadas. O manifesto inspecionado é um candidato, não uma implantação em produção autorizada. Confirmar backup recente recuperável, revisar divergências de conteúdo, repetir validações visual/SEO e obter aprovação humana antes de aplicar alterações. Não são afirmados ganhos de tráfego, posicionamento ou desempenho.
+
+## Evolução do produto — roadmap futuro
+
+- Avaliar monetização com Google AdSense, requisitos de admissão, consentimento, posicionamento dos anúncios e impacto no desempenho.
+- Criar ranking dinâmico de popularidade a partir de visualizações agregadas próprias e interações relevantes, com períodos definidos e filtros por categoria.
+- Explorar rankings de qualidade separados, com avaliações moderadas dos visitantes e critérios transparentes. Avaliar APIs externas oficiais somente se termos, atribuição, limites de armazenamento e custos permitirem o uso pretendido.
+- Automatizar atualizações periódicas, validação, controles contra abuso e fallback para o último ranking válido. Separar posições patrocinadas dos resultados orgânicos.
+
+São melhorias planejadas, não funcionalidades implementadas nem receitas comprovadas. A prioridade é concluir a publicação da versão atual.
 
 [Architecture](architecture.md) · [Validation evidence](validation.md)

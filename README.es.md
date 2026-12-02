@@ -26,7 +26,7 @@ Mi trabajo conecta ingeniería de software, IA aplicada, automatización de proc
 
 [**Bela — orquestación de agentes y automatización de contenidos**](02-artificial-intelligence/bela-openclaw/README.es.md) · OpenClaw, n8n, Supabase y gobernanza operativa · En desarrollo.
 
-[**O que fazer em Criciúma — modernización de WordPress y entrega controlada**](05-web-development/o-que-fazer-em-criciuma/README.es.md) · SEO técnico, preproducción y publicación selectiva · En desarrollo.
+[**O que fazer em Criciúma — desarrollo web original y evolución de WordPress**](05-web-development/o-que-fazer-em-criciuma/README.es.md) · Diseño y desarrollo originales, SEO técnico y publicación selectiva · Evolución continua.
 
 ## Áreas del portafolio
 

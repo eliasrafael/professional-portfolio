@@ -1,12 +1,12 @@
-# O que fazer em Criciúma — WordPress modernization and controlled delivery
+# O que fazer em Criciúma — original web development and WordPress evolution
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Portfolio](../../README.md)
 
-**Existing tourism portal; modernization prepared in staging, production release pending.**
+**Original portal designed and developed by me; later AI-assisted modernization prepared in staging, release pending.**
 
 ## Overview
 
-A local tourism and gastronomy portal featuring attractions, restaurant rankings and destination information. This case focuses on modernizing an existing WordPress installation, improving content and technical SEO, and preparing a controlled release without replacing production operational data.
+An original local tourism and gastronomy portal that I designed and programmed, featuring attractions, restaurant rankings and destination information. This case covers the original creation and subsequent AI-assisted modernization, technical SEO and controlled release preparation.
 
 ## Business problem
 
@@ -14,7 +14,7 @@ A legacy site contains project-owned code, third-party components, database-back
 
 ## My role
 
-I lead the modernization, technical investigation, SEO improvements, release planning and review, using AI-assisted engineering and explicit approval for production changes.
+I created the original website, including its visual layout and programming, before introducing AI-assisted development. I later adopted AI assistance to finalize improvements, investigate technical issues, strengthen SEO and plan controlled delivery. I remain responsible for technical decisions, review and production approval.
 
 ## Implementation
 
@@ -31,5 +31,14 @@ On 18 November 2026, the source GitHub records successful read-only pre-publicat
 ## Results and next milestone
 
 The demonstrated outcome is a versioned modernization and a selective deployment mechanism with documented safeguards. The latest inspected release manifest is a candidate, not an authorized production deployment. Confirm a recent recoverable backup, recheck content drift, repeat visual/SEO validation and obtain human approval before applying changes. No traffic, ranking or performance uplift is claimed.
+
+## Product evolution — future roadmap
+
+- Evaluate Google AdSense monetization, eligibility, consent requirements, ad placement and performance impact.
+- Build a dynamic popularity ranking from aggregated first-party page views and meaningful interactions, with clear time windows and category filters.
+- Explore separate quality rankings based on moderated visitor ratings and transparent criteria. Assess official external APIs only if their terms, attribution, storage limits and costs permit the intended use.
+- Automate periodic ranking updates with validation, anti-abuse controls and a fallback to the last valid ranking. Keep sponsored placements distinct from organic results.
+
+These are planned product improvements, not implemented features or revenue claims. Prioritize completing the current staging release first.
 
 [Architecture](architecture.md) · [Validation evidence](validation.md)

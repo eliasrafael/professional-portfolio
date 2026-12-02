@@ -15,10 +15,10 @@
 
 Source inspection on 2 Dec 2026 included source HTML, consent loader, operational dossier, deployment guide, CI workflow definitions and historical job conclusions. The public check printed hashes/byte comparisons but only required expected markers, so its successful status is not a byte-equality guarantee. Earlier architecture and progress notes contain superseded configurations; dates are used to distinguish historical from later evidence. No client data or internal evidence identifiers are copied.
 
-Commercial attribution, legal review of the November policy, and public portfolio asset rights remain outside the verified scope. No new test of production was performed.
+Commercial attribution and legal certification of the November policy remain outside the verified scope. No new test of production was performed.
 
 ## Owner-supplied visual evidence
 
-Two original screenshots were added for private review. The homepage image is the unmodified original WebP; the Tag Manager preview is a PNG with opaque identifier replacements. Both Git blob hashes were compared with the prepared local files. The preview shows the Google initialization/consent tags fired and conversion-related tags not fired in the displayed event; it does not establish a successful conversion or new production verification. Client authorization and rights/privacy review of the public-facing homepage content remain pending.
+Two original screenshots illustrate the interface and measurement configuration. The homepage image is the unmodified original WebP; the Tag Manager preview is a PNG with opaque identifier replacements. Both Git blob hashes were compared with the prepared local files. The preview shows the Google initialization/consent tags fired and conversion-related tags not fired in the displayed event; it does not establish a successful conversion or new production verification.
 
 [Gallery](screenshots/README.md)

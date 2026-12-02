@@ -15,5 +15,3 @@ Full-page view of the existing site, reservation form, services and measurement 
 The capture shows detected Google tags, fired initialization/consent tags and conversion-related tags that did not fire in the displayed event. It illustrates the configuration and observed preview state, not successful conversion delivery or legal compliance.
 
 ![Google Tag Manager — preview](tag-manager-preview.png)
-
-Private review only. The site screenshot contains the publicly displayed brand, business contacts, testimonials and portrait. Client permission and publication/privacy review are required before public visibility.

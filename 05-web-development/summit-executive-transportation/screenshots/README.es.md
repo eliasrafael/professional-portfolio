@@ -15,5 +15,3 @@ Vista completa del sitio existente, formulario de reserva, servicios y preferenc
 La captura muestra etiquetas detectadas, etiquetas de inicialización/consentimiento activadas y etiquetas de conversión no activadas en el evento mostrado. Ilustra la configuración y el estado de la vista previa, no la entrega correcta de conversiones ni el cumplimiento legal.
 
 ![Google Tag Manager — vista previa](tag-manager-preview.png)
-
-Solo para revisión privada. La portada contiene la marca, contactos comerciales, testimonios y retrato publicados en el sitio. Se requiere autorización del cliente y revisión de derechos y privacidad antes de la publicación.

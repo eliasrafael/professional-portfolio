@@ -2,7 +2,7 @@
 
 [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Portfolio](../../README.md)
 
-> Rascunho privado do portfólio. A identificação do cliente, imagens do site e publicação externa exigem autorização do cliente. Evidências históricas até 13 de novembro de 2026; sem novo teste em produção.
+> Evidências de engenharia históricas até 13 de novembro de 2026.
 
 ## Contexto e problema de negócio
 
@@ -32,9 +32,9 @@ O aceite do provedor é o limite de conversão, não um parâmetro de URL ou cli
 
 A documentação histórica registra um envio real autorizado com confirmação e notificação por e-mail em 30 de outubro de 2026, eventos de teste do GA4 e Google Ads e instrumentação publicada no GTM. O GitHub Actions registra em 13 de novembro de 2026 verificações bem-sucedidas de sintaxe JavaScript, templates de consentimento, empacotamento e uma verificação separada de marcadores de implantação pública do site atualizado. São resultados de engenharia, não de atribuição ou desempenho publicitário. A verificação obteve seis arquivos públicos e checou marcadores, não igualdade binária como critério de aprovação. Não foram feitos novos envios ou testes de anúncios em produção para este portfólio.
 
-## Limitações e publicação
+## Escopo e limitações
 
-Não são afirmados CPL, ROAS, receita, aumento de leads, posicionamento SEO ou resultado de chamadas elegíveis. A configuração atual de consentimento no GTM, a aprovação jurídica da política de novembro e a atribuição real não foram verificadas independentemente. Código original, IDs de contas, endpoint do formulário, identificadores de rastreamento, registros de clientes e documentação operacional privada estão excluídos. Duas capturas selecionadas pelo proprietário foram incluídas para revisão privada: a página inicial pública original e uma prévia do Tag Manager com identificadores de mensuração ocultados. A página inicial preserva os contatos comerciais, depoimentos e retrato exibidos publicamente no site; os direitos de publicação e a revisão de privacidade permanecem pendentes. A publicação continua bloqueada até autorização do cliente e revisão final.
+Não são afirmados CPL, ROAS, receita, aumento de leads, posicionamento SEO ou resultado de chamadas elegíveis. A configuração atual de consentimento no GTM, a aprovação jurídica da política de novembro e a atribuição real não foram verificadas independentemente. Código original, IDs de contas, endpoint do formulário, identificadores de rastreamento, registros de clientes e documentação operacional privada estão excluídos. Duas capturas ilustram a página inicial e a prévia do Tag Manager, com identificadores de mensuração ocultados.
 
 ## Stack
 

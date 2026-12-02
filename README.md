@@ -38,6 +38,8 @@ My work connects software engineering, applied AI, process automation, data anal
 
 [**Kratos Training — historical website design and development**](05-web-development/kratos-training/README.md) · Archived commissioned project.
 
+[**Satc — professional web development trajectory (2006–2025)**](05-web-development/satc-career/README.md) · Institutional web programming, archived interface generations and specialized sites during employment.
+
 ## Areas of work
 
 | Area | Focus | Portfolio status |

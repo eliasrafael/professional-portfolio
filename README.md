@@ -26,6 +26,8 @@ My work connects software engineering, applied AI, process automation, data anal
 
 [**Bela — agent orchestration and content automation**](02-artificial-intelligence/bela-openclaw/README.md) · OpenClaw, n8n, Supabase and operational governance · In development.
 
+[**O que fazer em Criciúma — original web development and WordPress evolution**](05-web-development/o-que-fazer-em-criciuma/README.md) · Original design and development, technical SEO and selective release · Ongoing product evolution.
+
 ## Areas of work
 
 | Area | Focus | Portfolio status |

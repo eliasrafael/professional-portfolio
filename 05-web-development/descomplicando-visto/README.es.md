@@ -22,9 +22,11 @@ La autoría y el alcance han sido confirmados por el desarrollador. El código o
 
 ## Evidencia visual — sitio original
 
-La captura completa muestra una cabecera con paisaje urbano, presentación de la empresa, tarjetas de ventajas y servicios, testimonios, preguntas frecuentes, llamadas a la acción y pie de contacto. Documenta la estructura visual; no se probaron envíos, acordeones ni rendimiento de conversión.
+![Descomplicando Visto — Captura de página completa](screenshots/homepage.webp)
 
-Captura original completa proporcionada por el desarrollador el 2 de diciembre de 2026. Imagen pendiente de adjuntar; sin capturas fabricadas. Pendiente revisión de derechos y privacidad.
+*Captura completa proporcionada el 2 de diciembre de 2026, convertida a WebP. Revisión privada; derechos y privacidad pendientes antes de publicar.*
+
+La captura completa muestra una cabecera con paisaje urbano, presentación de la empresa, tarjetas de ventajas y servicios, testimonios, preguntas frecuentes, llamadas a la acción y pie de contacto. Documenta la estructura visual; no se probaron envíos, acordeones ni rendimiento de conversión.
 
 ## Hoja de ruta individual de modernización
 

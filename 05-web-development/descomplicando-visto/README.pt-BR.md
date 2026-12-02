@@ -22,6 +22,10 @@ A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, ver
 
 ## Evidência visual — site original
 
+![Descomplicando Visto — Captura da página completa](screenshots/homepage.webp)
+
+*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP. Revisão privada; direitos e privacidade devem ser validados antes da publicação.*
+
 A captura completa apresenta hero com paisagem urbana, apresentação da empresa, cards de diferenciais e serviços, depoimentos, perguntas frequentes, chamadas para ação e rodapé de contato. Documenta a estrutura visual; envios, comportamento do accordion e desempenho de conversão não foram testados.
 
 Captura original de página completa fornecida pelo desenvolvedor em 2 de dezembro de 2026. Imagem pendente de anexação; sem capturas fabricadas. Revisão de direitos e privacidade ainda necessária.

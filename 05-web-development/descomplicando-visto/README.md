@@ -22,9 +22,11 @@ Authorship and project scope are confirmed by the developer. Original source cod
 
 ## Visual evidence — original website
 
-The full-page capture shows a cityscape hero, an overview of the business, differentiator and service cards, testimonials, FAQ, calls to action and contact footer. These sections document the visual structure; form submissions, accordion behavior and conversion performance were not tested.
+![Descomplicando Visto — Full-page capture](screenshots/homepage.webp)
 
-Original full-page screenshot supplied by the developer on 2 December 2026. Image attachment pending; no fabricated screenshots. Publication rights and privacy review remain necessary.
+*Full-page screenshot supplied on 2 December 2026, converted to WebP for display. Private review; rights and privacy clearance required before public release.*
+
+The full-page capture shows a cityscape hero, an overview of the business, differentiator and service cards, testimonials, FAQ, calls to action and contact footer. These sections document the visual structure; form submissions, accordion behavior and conversion performance were not tested.
 
 ## Individual modernization roadmap
 

@@ -22,6 +22,10 @@ A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, ver
 
 ## Evidência visual — site original
 
+![Educador de Cães — Captura da página completa](screenshots/homepage.webp)
+
+*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP. Revisão privada; direitos e privacidade devem ser validados antes da publicação.*
+
 A captura completa apresenta hero colorido, logotipos de parceiros, cards de serviços, galerias de fotos de pets, seção de transporte, descrição dos serviços, apresentação da equipe e contato. É evidência visual da entrega original, não prova de funcionalidade atual.
 
 Captura original de página completa fornecida pelo desenvolvedor em 2 de dezembro de 2026. Imagem pendente de anexação; sem capturas fabricadas. Revisão de direitos e privacidade ainda necessária.

@@ -22,9 +22,11 @@ La autoría y el alcance han sido confirmados por el desarrollador. El código o
 
 ## Evidencia visual — sitio original
 
-La captura completa muestra vehículos destacados con fotos, modelo, año, color, precio y enlaces de detalle, navegación por marca, contacto y mapa. Los vehículos y precios históricos no son ofertas actuales; la imagen no verifica la actualización de datos ni el funcionamiento de enlaces.
+![CCar Multimarcas — Captura de página completa](screenshots/homepage.webp)
 
-Captura original completa proporcionada por el desarrollador el 2 de diciembre de 2026. Imagen pendiente de adjuntar; sin capturas fabricadas. Pendiente revisión de derechos y privacidad.
+*Captura completa proporcionada el 2 de diciembre de 2026, convertida a WebP. Revisión privada; derechos y privacidad pendientes antes de publicar.*
+
+La captura completa muestra vehículos destacados con fotos, modelo, año, color, precio y enlaces de detalle, navegación por marca, contacto y mapa. Los vehículos y precios históricos no son ofertas actuales; la imagen no verifica la actualización de datos ni el funcionamiento de enlaces.
 
 ## Hoja de ruta individual de modernización
 

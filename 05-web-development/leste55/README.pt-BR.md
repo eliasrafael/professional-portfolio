@@ -22,6 +22,10 @@ A autoria e o escopo foram confirmados pelo desenvolvedor. Código original, ver
 
 ## Evidência visual — site original
 
+![Leste55 — Captura da página completa](screenshots/homepage.webp)
+
+*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP. Revisão privada; direitos e privacidade devem ser validados antes da publicação.*
+
 A captura completa apresenta hero, apresentação da agência, seções alternadas de serviços, área de blog e formulário de contato. O layout visual original foi fornecido; minha contribuição foi sua implementação web. O post de exemplo do blog e o formulário visíveis não comprovam conteúdo editorial finalizado nem envios funcionais.
 
 Captura original de página completa fornecida pelo desenvolvedor em 2 de dezembro de 2026. Imagem pendente de anexação; sem capturas fabricadas. Revisão de direitos e privacidade ainda necessária.

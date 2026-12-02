@@ -22,9 +22,11 @@ Authorship and project scope are confirmed by the developer. Original source cod
 
 ## Visual evidence — original website
 
-The full-page capture shows a colorful hero, partner logos, service cards, pet-care photo galleries, a transport section, service descriptions, team presentation and contact information. The layout is evidence of the original delivery, not proof of current functionality.
+![Educador de Cães — Full-page capture](screenshots/homepage.webp)
 
-Original full-page screenshot supplied by the developer on 2 December 2026. Image attachment pending; no fabricated screenshots. Publication rights and privacy review remain necessary.
+*Full-page screenshot supplied on 2 December 2026, converted to WebP for display. Private review; rights and privacy clearance required before public release.*
+
+The full-page capture shows a colorful hero, partner logos, service cards, pet-care photo galleries, a transport section, service descriptions, team presentation and contact information. The layout is evidence of the original delivery, not proof of current functionality.
 
 ## Individual modernization roadmap
 

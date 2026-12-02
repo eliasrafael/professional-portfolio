@@ -22,9 +22,11 @@ Authorship and project scope are confirmed by the developer. Original source cod
 
 ## Visual evidence — original website
 
-The full-page capture shows featured vehicle cards with photos, model, year, color, price and detail links, brand navigation, contact information and a map. Historical vehicle listings and prices are not current offers; the image does not verify feed freshness or detail-link behavior.
+![CCar Multimarcas — Full-page capture](screenshots/homepage.webp)
 
-Original full-page screenshot supplied by the developer on 2 December 2026. Image attachment pending; no fabricated screenshots. Publication rights and privacy review remain necessary.
+*Full-page screenshot supplied on 2 December 2026, converted to WebP for display. Private review; rights and privacy clearance required before public release.*
+
+The full-page capture shows featured vehicle cards with photos, model, year, color, price and detail links, brand navigation, contact information and a map. Historical vehicle listings and prices are not current offers; the image does not verify feed freshness or detail-link behavior.
 
 ## Individual modernization roadmap
 

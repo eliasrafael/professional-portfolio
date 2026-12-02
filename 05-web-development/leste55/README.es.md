@@ -22,9 +22,11 @@ La autoría y el alcance han sido confirmados por el desarrollador. El código o
 
 ## Evidencia visual — sitio original
 
-La captura completa muestra cabecera, presentación de la agencia, secciones alternas de servicios, blog y formulario de contacto. El diseño visual original fue proporcionado; mi aportación es la implementación web. La entrada de ejemplo del blog y el formulario visibles no prueban contenido editorial terminado ni envíos funcionales.
+![Leste55 — Captura de página completa](screenshots/homepage.webp)
 
-Captura original completa proporcionada por el desarrollador el 2 de diciembre de 2026. Imagen pendiente de adjuntar; sin capturas fabricadas. Pendiente revisión de derechos y privacidad.
+*Captura completa proporcionada el 2 de diciembre de 2026, convertida a WebP. Revisión privada; derechos y privacidad pendientes antes de publicar.*
+
+La captura completa muestra cabecera, presentación de la agencia, secciones alternas de servicios, blog y formulario de contacto. El diseño visual original fue proporcionado; mi aportación es la implementación web. La entrada de ejemplo del blog y el formulario visibles no prueban contenido editorial terminado ni envíos funcionales.
 
 ## Hoja de ruta individual de modernización
 

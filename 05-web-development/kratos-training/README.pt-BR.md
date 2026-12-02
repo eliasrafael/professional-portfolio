@@ -14,6 +14,10 @@ Criei o layout e desenvolvi o site original integralmente, incluindo a programa�
 
 ## Evidência visual — site original
 
-A captura completa fornecida documenta o site preservado. Fotos originais, retratos da equipe e materiais de terceiros exigem revisão de direitos e privacidade antes do reúso público. A imagem ainda não está anexada ao case no GitHub. Não foram realizados novos testes de execução ou funcionalidade.
+![Kratos Training — Captura da página completa](screenshots/homepage.webp)
+
+*Captura completa fornecida em 2 de dezembro de 2026, convertida para WebP. Revisão privada; direitos e privacidade devem ser validados antes da publicação.*
+
+A captura completa fornecida documenta o site preservado. Fotos originais, retratos da equipe e materiais de terceiros exigem revisão de direitos e privacidade antes do reúso público. Não foram realizados novos testes de execução ou funcionalidade.
 
 É uma entrega arquivada, não uma modernização programada. Manter privado o endereço temporário; não implica reativação ou redesign.

@@ -28,6 +28,16 @@ Mi trabajo conecta ingeniería de software, IA aplicada, automatización de proc
 
 [**O que fazer em Criciúma — desarrollo web original y evolución de WordPress**](05-web-development/o-que-fazer-em-criciuma/README.es.md) · Diseño y desarrollo originales, SEO técnico y publicación selectiva · Evolución continua.
 
+[**Descomplicando Visto — Desarrollo original y evolución continua**](05-web-development/descomplicando-visto/README.es.md) · Diseño original y desarrollo completo; modernización prevista.
+
+[**CCar Multimarcas — Desarrollo original y evolución continua**](05-web-development/ccar-multimarcas/README.es.md) · Diseño, desarrollo e integración JSON de inventario; modernización prevista.
+
+[**Educador de Cães — Desarrollo original y evolución continua**](05-web-development/educador-de-caes/README.es.md) · Diseño original y desarrollo completo; modernización prevista.
+
+[**Leste55 — Desarrollo original y evolución continua**](05-web-development/leste55/README.es.md) · Implementación HTML de diseño proporcionado y programación; modernización prevista.
+
+[**Kratos Training — diseño y desarrollo web histórico**](05-web-development/kratos-training/README.es.md) · Proyecto contratado archivado.
+
 ## Áreas del portafolio
 
 | Área | Estado |

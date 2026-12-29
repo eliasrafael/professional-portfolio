@@ -11,8 +11,8 @@
 
 - [BOCRIL](https://bocril.com.br/) — La agencia Nolua Digital me encargó el desarrollo del sitio web de un fabricante de productos de caucho industrial. Los visitantes pueden consultar el catálogo y solicitar un presupuesto. La agencia figura en los créditos.
 
-## Referencia en revisión
+## Proyecto web independiente
 
-- [Bodes 4x4](https://bodes4x4.com.br/) — Comunidad todoterreno y eventos. Contribución individual pendiente de confirmación.
+- [Bodes 4x4](https://bodes4x4.com.br/) — Desarrollé el sitio por encargo directo para la comunidad todoterreno. Reúne información del grupo, eventos y opciones de contacto.
 
 [Historical gallery](../historical-gallery/README.es.md)

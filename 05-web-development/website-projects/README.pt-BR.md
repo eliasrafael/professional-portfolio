@@ -13,6 +13,6 @@
 
 ## Projeto web independente
 
-- [Bodes 4x4](../bodes4x4/README.pt-BR.md) — Um colega me pediu diretamente que criasse o site do Bodes 4x4. Criei o layout e desenvolvi o site completo.
+- [Bodes 4x4](../bodes4x4/README.pt-BR.md) — Recebi o projeto do Bodes 4x4 por indicação. Criei o layout e desenvolvi o site completo.
 
 [Historical gallery](../historical-gallery/README.pt-BR.md)

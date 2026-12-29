@@ -6,7 +6,7 @@
 
 ## Minha contribuição
 
-**Um colega me pediu diretamente que criasse o site do Bodes 4x4. Criei o layout e desenvolvi o site completo.**
+**Recebi o projeto do Bodes 4x4 por indicação. Criei o layout e desenvolvi o site completo.**
 
 ## Um ponto de encontro para a comunidade off-road
 

@@ -13,6 +13,6 @@
 
 ## Independent web project
 
-- [Bodes 4x4](../bodes4x4/README.md) — A colleague asked me directly to create the Bodes 4x4 website. I designed the layout and built the entire site.
+- [Bodes 4x4](../bodes4x4/README.md) — The Bodes 4x4 project came to me through a referral. I designed the layout and built the entire site.
 
 [Historical gallery](../historical-gallery/README.md)

@@ -6,7 +6,7 @@
 
 ## Mi contribución
 
-**Un colega me pidió directamente que creara el sitio de Bodes 4x4. Diseñé la interfaz y desarrollé el sitio completo.**
+**El proyecto de Bodes 4x4 me llegó por recomendación. Diseñé la interfaz y desarrollé el sitio completo.**
 
 ## Un punto de encuentro para la comunidad todoterreno
 

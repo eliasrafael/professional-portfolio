@@ -7,11 +7,12 @@
 - [Educador de Cães](../educador-de-caes/README.pt-BR.md) — Layout original e desenvolvimento completo; modernização planejada.
 - [Leste55](../leste55/README.pt-BR.md) — Implementação HTML de layout fornecido e programação; modernização planejada.
 
-## Referências em revisão
+## Projetos para agências
 
-- [BOCRIL](https://bocril.com.br/) — Produtos industriais de borracha e pedidos de orçamento. O site atual credita a Nolua Digital.
-- [Bodes 4x4](https://bodes4x4.com.br/) — Comunidade off-road, eventos e informações para participantes.
+- [BOCRIL](https://bocril.com.br/) — A agência Nolua Digital me encaminhou o desenvolvimento do site de uma indústria de borrachas. Os visitantes podem consultar o catálogo e solicitar um orçamento. A agência aparece nos créditos do site.
 
-A contribuição individual e a versão de cada site ainda precisam de confirmação.
+## Referência em revisão
+
+- [Bodes 4x4](https://bodes4x4.com.br/) — Comunidade off-road e eventos. Participação individual a confirmar.
 
 [Historical gallery](../historical-gallery/README.pt-BR.md)

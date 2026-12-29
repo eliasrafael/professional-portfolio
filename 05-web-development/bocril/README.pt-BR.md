@@ -6,7 +6,7 @@
 
 ## Minha contribuição
 
-A agência Nolua Digital me encarregou do desenvolvimento do site da BOCRIL, indústria de borrachas. O site apresenta materiais, categorias de produtos e opções de contato para pedir orçamento. A agência aparece nos créditos do rodapé.
+Desenvolvi o site da BOCRIL a pedido da agência Nolua Digital. Os visitantes podem consultar o catálogo de produtos de borracha industrial, conferir as especificações dos materiais e solicitar um orçamento.
 
 ## Captura da página inteira
 

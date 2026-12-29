@@ -6,11 +6,9 @@
 
 ## Mi contribución
 
-Desarrollé el sitio por encargo directo para la comunidad todoterreno. Reúne información del grupo, anuncios de eventos y un formulario de contacto.
+Desarrollé el sitio de Bodes 4x4 por encargo directo de la comunidad todoterreno. Los miembros pueden consultar los detalles de los encuentros nacionales y ponerse en contacto con los organizadores.
 
 ## Captura de página completa
-
-La captura muestra una versión anterior de la página. Los eventos son históricos y algunas descripciones de productos contienen textos de ejemplo.
 
 [Abrir imagen completa](screenshots/homepage.webp)
 

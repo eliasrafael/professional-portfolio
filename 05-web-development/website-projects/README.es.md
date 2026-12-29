@@ -9,10 +9,10 @@
 
 ## Trabajo para agencias
 
-- [BOCRIL](../bocril/README.es.md) — La agencia Nolua Digital me encargó el desarrollo del sitio web de un fabricante de productos de caucho industrial. Los visitantes pueden consultar el catálogo y solicitar un presupuesto. La agencia figura en los créditos.
+- [BOCRIL](../bocril/README.es.md) — Nolua Digital me encargó el desarrollo del sitio de BOCRIL. Los visitantes pueden consultar el catálogo de productos de caucho industrial, revisar las especificaciones de los materiales y solicitar un presupuesto.
 
 ## Proyecto web independiente
 
-- [Bodes 4x4](../bodes4x4/README.es.md) — Desarrollé el sitio por encargo directo para la comunidad todoterreno. Reúne información del grupo, eventos y opciones de contacto.
+- [Bodes 4x4](../bodes4x4/README.es.md) — Desarrollé el sitio de Bodes 4x4 por encargo directo de la comunidad todoterreno. Los miembros pueden consultar los detalles de los encuentros nacionales y ponerse en contacto con los organizadores.
 
 [Historical gallery](../historical-gallery/README.es.md)

@@ -6,7 +6,7 @@
 
 ## Mi contribución
 
-La agencia Nolua Digital me encargó el desarrollo del sitio de BOCRIL, fabricante de productos de caucho industrial. El sitio presenta materiales, categorías de productos y opciones para solicitar presupuestos. La agencia figura en el pie de página.
+Nolua Digital me encargó el desarrollo del sitio de BOCRIL. Los visitantes pueden consultar el catálogo de productos de caucho industrial, revisar las especificaciones de los materiales y solicitar un presupuesto.
 
 ## Captura de página completa
 

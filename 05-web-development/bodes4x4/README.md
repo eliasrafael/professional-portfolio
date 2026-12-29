@@ -6,11 +6,9 @@
 
 ## My contribution
 
-I developed the website on a direct request for the off-road community. It brings together group information, event announcements and a contact form.
+I developed the Bodes 4x4 website directly for the off-road community. Members can find details about national gatherings and contact the organizers.
 
 ## Full-page capture
-
-The capture shows the page at one point in time. The events shown are historical and some product descriptions contain sample text.
 
 [Open full image](screenshots/homepage.webp)
 

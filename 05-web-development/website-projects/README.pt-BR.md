@@ -9,10 +9,10 @@
 
 ## Projetos para agências
 
-- [BOCRIL](../bocril/README.pt-BR.md) — A agência Nolua Digital me encaminhou o desenvolvimento do site de uma indústria de borrachas. Os visitantes podem consultar o catálogo e solicitar um orçamento. A agência aparece nos créditos do site.
+- [BOCRIL](../bocril/README.pt-BR.md) — Desenvolvi o site da BOCRIL a pedido da agência Nolua Digital. Os visitantes podem consultar o catálogo de produtos de borracha industrial, conferir as especificações dos materiais e solicitar um orçamento.
 
 ## Projeto web independente
 
-- [Bodes 4x4](../bodes4x4/README.pt-BR.md) — Desenvolvi o site por solicitação direta para a comunidade off-road. O site reúne informações do grupo, eventos e canais de contato.
+- [Bodes 4x4](../bodes4x4/README.pt-BR.md) — Desenvolvi o site do Bodes 4x4 por solicitação direta. A página apresenta a comunidade off-road, divulga os encontros nacionais e permite que os participantes entrem em contato com a organização.
 
 [Historical gallery](../historical-gallery/README.pt-BR.md)

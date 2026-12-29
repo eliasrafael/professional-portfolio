@@ -6,11 +6,9 @@
 
 ## Minha contribuição
 
-Desenvolvi o site por solicitação direta para a comunidade off-road. A página reúne informações do grupo, divulgação de encontros e um formulário de contato.
+Desenvolvi o site do Bodes 4x4 por solicitação direta. A página apresenta a comunidade off-road, divulga os encontros nacionais e permite que os participantes entrem em contato com a organização.
 
 ## Captura da página inteira
-
-A captura registra uma versão da página com eventos passados e textos de exemplo em algumas descrições de produtos.
 
 [Abrir imagem completa](screenshots/homepage.webp)
 

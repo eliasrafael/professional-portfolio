@@ -6,7 +6,7 @@
 
 ## My contribution
 
-Nolua Digital asked me to develop the website for BOCRIL, an industrial rubber manufacturer. The site presents materials, product categories and ways to request a quotation. Nolua Digital is credited in the footer.
+Nolua Digital commissioned me to develop BOCRIL’s website. Visitors can explore industrial rubber products by category, check material specifications and request a quote.
 
 ## Full-page capture
 

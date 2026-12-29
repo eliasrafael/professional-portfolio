@@ -13,6 +13,6 @@
 
 ## Proyecto web independiente
 
-- [Bodes 4x4](../bodes4x4/README.es.md) — Un colega me pidió directamente que creara el sitio de Bodes 4x4. Diseñé la interfaz y desarrollé el sitio completo.
+- [Bodes 4x4](../bodes4x4/README.es.md) — El proyecto de Bodes 4x4 me llegó por recomendación. Diseñé la interfaz y desarrollé el sitio completo.
 
 [Historical gallery](../historical-gallery/README.es.md)

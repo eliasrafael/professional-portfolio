@@ -6,7 +6,7 @@
 
 ## My contribution
 
-**A colleague asked me directly to create the Bodes 4x4 website. I designed the layout and built the entire site.**
+**The Bodes 4x4 project came to me through a referral. I designed the layout and built the entire site.**
 
 ## A home for the off-road community
 

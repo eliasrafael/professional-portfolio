@@ -11,8 +11,8 @@
 
 - [BOCRIL](https://bocril.com.br/) — Nolua Digital commissioned me to develop the website for an industrial rubber manufacturer. Visitors can browse products and request a quote. The site credits the agency.
 
-## Reference under review
+## Independent web project
 
-- [Bodes 4x4](https://bodes4x4.com.br/) — Off-road community and events. Individual contribution pending confirmation.
+- [Bodes 4x4](https://bodes4x4.com.br/) — I developed the website directly for the off-road community. It brings together group information, events and contact options.
 
 [Historical gallery](../historical-gallery/README.md)

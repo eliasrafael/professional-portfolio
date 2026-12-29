@@ -9,10 +9,10 @@
 
 ## Agency work
 
-- [BOCRIL](../bocril/README.md) — Nolua Digital commissioned me to develop BOCRIL’s website. Visitors can explore industrial rubber products by category, check material specifications and request a quote.
+- [BOCRIL](../bocril/README.md) — I designed the layout and built the entire BOCRIL website for a project referred to me by Nolua Digital.
 
 ## Independent web project
 
-- [Bodes 4x4](../bodes4x4/README.md) — I developed the Bodes 4x4 website directly for the off-road community. Members can find details about national gatherings and contact the organizers.
+- [Bodes 4x4](../bodes4x4/README.md) — A colleague asked me directly to create the Bodes 4x4 website. I designed the layout and built the entire site.
 
 [Historical gallery](../historical-gallery/README.md)

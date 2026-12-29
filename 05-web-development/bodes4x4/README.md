@@ -6,7 +6,13 @@
 
 ## My contribution
 
-I developed the Bodes 4x4 website directly for the off-road community. Members can find details about national gatherings and contact the organizers.
+**A colleague asked me directly to create the Bodes 4x4 website. I designed the layout and built the entire site.**
+
+## A home for the off-road community
+
+I organized the homepage around two audiences. New visitors can discover the group through a video and photos of trail outings. Members looking for the national gathering can go straight to the dates, location and accommodation details.
+
+I used large vehicle photos, angled section breaks and yellow accents to highlight actions such as joining a gathering. I also brought together event announcements, social links and a contact form on the same page.
 
 ## Full-page capture
 

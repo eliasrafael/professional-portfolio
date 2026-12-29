@@ -9,10 +9,10 @@
 
 ## Agency work
 
-- [BOCRIL](https://bocril.com.br/) — Nolua Digital commissioned me to develop the website for an industrial rubber manufacturer. Visitors can browse products and request a quote. The site credits the agency.
+- [BOCRIL](../bocril/README.md) — Nolua Digital commissioned me to develop the website for an industrial rubber manufacturer. Visitors can browse products and request a quote. The site credits the agency.
 
 ## Independent web project
 
-- [Bodes 4x4](https://bodes4x4.com.br/) — I developed the website directly for the off-road community. It brings together group information, events and contact options.
+- [Bodes 4x4](../bodes4x4/README.md) — I developed the website directly for the off-road community. It brings together group information, events and contact options.
 
 [Historical gallery](../historical-gallery/README.md)

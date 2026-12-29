@@ -11,8 +11,8 @@
 
 - [BOCRIL](https://bocril.com.br/) — A agência Nolua Digital me encaminhou o desenvolvimento do site de uma indústria de borrachas. Os visitantes podem consultar o catálogo e solicitar um orçamento. A agência aparece nos créditos do site.
 
-## Referência em revisão
+## Projeto web independente
 
-- [Bodes 4x4](https://bodes4x4.com.br/) — Comunidade off-road e eventos. Participação individual a confirmar.
+- [Bodes 4x4](https://bodes4x4.com.br/) — Desenvolvi o site por solicitação direta para a comunidade off-road. O site reúne informações do grupo, eventos e canais de contato.
 
 [Historical gallery](../historical-gallery/README.pt-BR.md)

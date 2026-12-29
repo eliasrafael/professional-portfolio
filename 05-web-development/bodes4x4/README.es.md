@@ -6,7 +6,13 @@
 
 ## Mi contribución
 
-Desarrollé el sitio de Bodes 4x4 por encargo directo de la comunidad todoterreno. Los miembros pueden consultar los detalles de los encuentros nacionales y ponerse en contacto con los organizadores.
+**Un colega me pidió directamente que creara el sitio de Bodes 4x4. Diseñé la interfaz y desarrollé el sitio completo.**
+
+## Un punto de encuentro para la comunidad todoterreno
+
+Organicé la portada para dos públicos. Quienes llegan por primera vez pueden conocer al grupo a través de un vídeo y fotografías de las rutas. Los miembros pueden consultar las fechas, la ubicación y el alojamiento del encuentro nacional.
+
+Utilicé fotografías de vehículos en gran formato, cortes diagonales y detalles en amarillo para destacar acciones como participar en el encuentro. También reuní en la página los anuncios de eventos, los enlaces a redes sociales y el formulario de contacto.
 
 ## Captura de página completa
 
